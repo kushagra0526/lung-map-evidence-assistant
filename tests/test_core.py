@@ -57,3 +57,48 @@ def test_nsclc_describe():
 def test_nsclc_load_real_map():
     rs = nsclc.load("data/NSCLC.xml")
     assert len(rs) == 562 and sum(1 for x in rs if x["pmids"]) > 500
+
+
+PM_XML = """<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>1</PMID><Article>
+<ArticleTitle>A <i>title</i></ArticleTitle><Abstract><AbstractText Label="A">First part.</AbstractText>
+<AbstractText>Second <b>part</b>.</AbstractText></Abstract></Article></MedlineCitation></PubmedArticle>
+<PubmedArticle><MedlineCitation><PMID>2</PMID><Article><ArticleTitle>No abstract</ArticleTitle></Article></MedlineCitation></PubmedArticle></PubmedArticleSet>"""
+
+
+def test_parse_abstracts():
+    from lung_map_assistant import pubmed
+    r = pubmed.parse_abstracts(PM_XML)
+    assert r["1"] == {"title": "A title", "abstract": "First part. Second part."}
+    assert r["2"]["abstract"] == ""
+
+
+def test_relevant_sentences():
+    from lung_map_assistant import pubmed
+    t = "MDM2 binds p53. We studied lung cells. Mdm2 ubiquitinates TP53 and limits it."
+    assert pubmed.relevant_sentences(t, ["MDM2"], ["p53", "TP53"]) == ["MDM2 binds p53.", "Mdm2 ubiquitinates TP53 and limits it."]
+    assert pubmed.relevant_sentences(t, ["MDM2"], ["EGFR"]) == []
+
+
+def test_balanced_accuracy_and_baselines():
+    r = [{"label": "correct", "verdict": "supports"}, {"label": "correct", "verdict": "supports"},
+         {"label": "incorrect", "verdict": "supports"}]
+    assert scoring.balanced_accuracy(r) == pytest.approx(0.5)
+    it = {"agents": ["MDM2", "TP53"], "text": "MDM2 inhibits TP53."}
+    assert scoring.keyword_baseline(it) == "supports"
+    assert scoring.keyword_baseline({**it, "text": "MDM2 may inhibit TP53."}) == "partial"
+    assert scoring.keyword_baseline({**it, "text": "MDM2 was studied."}) == "does_not_support"
+
+
+def test_split_is_deterministic_and_balanced():
+    assert scoring.split_of("123") == scoring.split_of("123")
+    assert 350 < sum(scoring.split_of(i) == "test" for i in range(1000)) < 650
+
+
+def test_direction_check():
+    from lung_map_assistant import report
+    r = {"type": "POSITIVE_INFLUENCE", "reactants": ["TP53"], "products": ["MDM2"]}
+    st = lambda t, a, b: {"type": t, "subj": {"name": a}, "obj": {"name": b}}
+    assert report.direction_check(r, st("IncreaseAmount", "TP53", "MDM2")) is None
+    assert "reversed" in report.direction_check(r, st("DecreaseAmount", "MDM2", "TP53"))
+    assert "opposite sign" in report.direction_check(r, st("Inhibition", "TP53", "MDM2"))
+    assert report.direction_check(r, {"type": "Complex", "members": [{"name": "MDM2"}, {"name": "TP53"}]}) is None

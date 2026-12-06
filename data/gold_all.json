@@ -1,0 +1,6474 @@
+[
+ {
+  "model": "aml",
+  "stmt_hash": "-8581610401397729",
+  "source_hash": "-960410792888615686",
+  "claim": "Complex(TP53, EZH2)",
+  "type": "Complex",
+  "agents": [
+   "TP53",
+   "EZH2"
+  ],
+  "pmid": "22287205",
+  "source_api": "reach",
+  "text": "It will be interesting to further examine the interaction of p53 and EZH2.",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "-8581610401397729",
+  "source_hash": "6376996955585617883",
+  "claim": "Complex(TP53, EZH2)",
+  "type": "Complex",
+  "agents": [
+   "TP53",
+   "EZH2"
+  ],
+  "pmid": "23516355",
+  "source_api": "reach",
+  "text": "ChIP experiments showed that EZH2 binds the p53 RE within the p2 promoter only in primary B cells, but not in LCL (XREF_FIG).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "-8581610401397729",
+  "source_hash": "5291198310098771286",
+  "claim": "Complex(TP53, EZH2)",
+  "type": "Complex",
+  "agents": [
+   "TP53",
+   "EZH2"
+  ],
+  "pmid": "31827082",
+  "source_api": "sparser",
+  "text": "Mechanistically, mutant p53 interacts with EZH2 and enhances its association with the chromatin, thereby increasing the levels of H3K27me3 in genes regulating HSPC self-renewal and differentiation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "-8581610401397729",
+  "source_hash": "1599961262950726512",
+  "claim": "Complex(TP53, EZH2)",
+  "type": "Complex",
+  "agents": [
+   "TP53",
+   "EZH2"
+  ],
+  "pmid": "31827082",
+  "source_api": "isi",
+  "text": "Mechanistically, mutant p53 interacts with EZH2 and enhances its association with the chromatin, thereby increasing the levels of H3K27me3 in genes regulating HSPC self-renewal and differentiation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "-309379811317698",
+  "source_hash": "1455076584944524316",
+  "claim": "Complex(TP53, ESR1)",
+  "type": "Complex",
+  "agents": [
+   "TP53",
+   "ESR1"
+  ],
+  "pmid": "31216622",
+  "source_api": "reach",
+  "text": "Mutations P151T and P278A, on the other hand, showed a large deviation from the native p53 and ERalpha complex in atoms and residues at the surface.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "25199386481017213",
+  "source_hash": "-4386039078586364213",
+  "claim": "Phosphorylation(SRC, KRAS) residue=Y position=64",
+  "type": "Phosphorylation",
+  "agents": [
+   "SRC",
+   "KRAS"
+  ],
+  "pmid": "34725361",
+  "source_api": "reach",
+  "text": "Wild-type and Q61H-mutant KRAS are both phosphorylated by Src on Tyr32 and Tyr64 and dephosphorylated by SHP2, however, SHP2i does not reduce ERK phosphorylation in KRAS Q61H cells.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "-27798100464261047",
+  "source_hash": "-8338078038306253936",
+  "claim": "Complex(TP53, MDM2)",
+  "type": "Complex",
+  "agents": [
+   "TP53",
+   "MDM2"
+  ],
+  "pmid": "31289443",
+  "source_api": "sparser",
+  "text": "Based on the MDM2-p53 interaction, inhibition of MDM2 was postulated to reactivate WT-p53 and its tumor suppressor functions, making it a potential therapeutic target.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "-2625142319587850",
+  "source_hash": "-8074755516567172745",
+  "claim": "Phosphorylation(KIT, CBL)",
+  "type": "Phosphorylation",
+  "agents": [
+   "KIT",
+   "CBL"
+  ],
+  "pmid": "15315962",
+  "source_api": "sparser",
+  "text": "The activated KIT in turn induces phosphorylation and activation of Cbl proteins.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "27281486907452402",
+  "source_hash": "5386556636537641816",
+  "claim": "Activation(RAB23, cell population proliferation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "RAB23",
+   "cell population proliferation"
+  ],
+  "pmid": "31423247",
+  "source_api": "reach",
+  "text": "Furthermore, the data demonstrated that Rab23 increased the proliferation of CRC cells via the ERK and AKT signaling pathways.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "27418950315403024",
+  "source_hash": "-9167898820548192213",
+  "claim": "Complex(TRIP11, FLT3)",
+  "type": "Complex",
+  "agents": [
+   "TRIP11",
+   "FLT3"
+  ],
+  "pmid": "36627146",
+  "source_api": "sparser",
+  "text": "To the best of our knowledge, we report the third case of MLN-TK with a TRIP11::FLT3 gene fusion.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "820655396392492",
+  "source_hash": "-3441039776075810997",
+  "claim": "Complex(ROS1, CD74)",
+  "type": "Complex",
+  "agents": [
+   "ROS1",
+   "CD74"
+  ],
+  "pmid": "34907086",
+  "source_api": "sparser",
+  "text": "Here, we employ an unbiased forward mutagenesis screen in Ba/F3 CD74-ROS1 and EZR-ROS1 cells to identify resistance liabilities to entrectinib, lorlatinib, and repotrectinib.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "23101973424569919",
+  "source_hash": "5017961847995638129",
+  "claim": "Complex(RUNX1, TP53)",
+  "type": "Complex",
+  "agents": [
+   "RUNX1",
+   "TP53"
+  ],
+  "pmid": "33802367",
+  "source_api": "sparser",
+  "text": "We also identified genetic aberrations associated with patient outcomes:  TP53  and -7/del(7q) were associated with an inferior chance of survival,  RUNX1 ,  TP53  and  IDH1/2  were associated with leukemic transformation and  SF3B1 ,  IDH1/2 ,  ASXL1  and del(20q) were associated with fibrotic progression.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "22394076552085520",
+  "source_hash": "-1268366549811360039",
+  "claim": "Inhibition(TP53, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "TP53",
+   "EGFR"
+  ],
+  "pmid": "30910997",
+  "source_api": "reach",
+  "text": "DYRK1A (dual-specificity tyrosine phosphorylated and tyrosine regulated kinase 1A), an EGFR stabilizing kinase, is downregulated by p53 and, when ectopically expressed, can attenuate p53 activation induced EGFR reduction and cellular senescence.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "11505152399130314",
+  "source_hash": "5119497697675830400",
+  "claim": "Complex(HNRNPK, MYC)",
+  "type": "Complex",
+  "agents": [
+   "HNRNPK",
+   "MYC"
+  ],
+  "pmid": "33912162",
+  "source_api": "sparser",
+  "text": "It has been observed that hnRNP K binds to the CT-rich regions of the MYC promoter, enhancing transcription of this gene ( xref \u2013 xref ).",
+  "tags": [
+   "act_vs_amt",
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "aml",
+  "stmt_hash": "-11015294140009736",
+  "source_hash": "3575128324049912673",
+  "claim": "Complex(TP53, ESR2)",
+  "type": "Complex",
+  "agents": [
+   "TP53",
+   "ESR2"
+  ],
+  "pmid": "30990221",
+  "source_api": "sparser",
+  "text": "ESR2-TP53 interaction was analyzed with multiple assays including in situ proximity ligation assay (PLA).",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "-11730076603531041",
+  "source_hash": "7313682682525963493",
+  "claim": "Autophosphorylation(ALK) residue=Y position=1604",
+  "type": "Autophosphorylation",
+  "agents": [
+   "ALK"
+  ],
+  "pmid": "34270745",
+  "source_api": "sparser",
+  "text": "The tetrasaccharide of DS was required and was sufficient for inducing autophosphorylation of ALK at tyrosine 1604, a marker for activated ALK.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "-11730076603531041",
+  "source_hash": "-5592605550895376849",
+  "claim": "Autophosphorylation(ALK) residue=Y position=1604",
+  "type": "Autophosphorylation",
+  "agents": [
+   "ALK"
+  ],
+  "pmid": "28432815",
+  "source_api": "sparser",
+  "text": "We show that in addition to autophosphorylation of ALK at Y1278 and Y1604, following the fate of phosphorylated ALK at Y1586 also provides a marker of active ALK levels.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "11662375182817304",
+  "source_hash": "2264923363407737335",
+  "claim": "Complex(MC1R, NF1)",
+  "type": "Complex",
+  "agents": [
+   "MC1R",
+   "NF1"
+  ],
+  "pmid": "33187641",
+  "source_api": "sparser",
+  "text": "Using co-immunoprecipitation and Bioluminescence Resonance Energy Transfer experiments we demonstrated a physical interaction of Nf1 with MC1R. In particular, the GAP domain of Nf1 directly and constitutively interacts with MC1R in melanocytes.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "25242875446567976",
+  "source_hash": "-7976450520598504300",
+  "claim": "Ubiquitination(FBXW7, NF1)",
+  "type": "Ubiquitination",
+  "agents": [
+   "FBXW7",
+   "NF1"
+  ],
+  "pmid": "22118770",
+  "source_api": "reach",
+  "text": "More significantly, SAG cotransfection promoted FBXW7 mediated ubiquitination of endogenous NF1, as demonstrated by slower migrating bands (XREF_FIG, top panel), which was not observed when FBXW7 was transfected alone (XREF_FIG, top).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "27983438535729417",
+  "source_hash": "-7597664860897539220",
+  "claim": "Phosphorylation(STK11, SIRT1)",
+  "type": "Phosphorylation",
+  "agents": [
+   "STK11",
+   "SIRT1"
+  ],
+  "pmid": "34216621",
+  "source_api": "reach",
+  "text": "Resveratrol induced Sirt1 phosphorylation by LKB1 mediates mitochondrial metabolism.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "27983438535729417",
+  "source_hash": "-7709098056765018080",
+  "claim": "Phosphorylation(STK11, SIRT1)",
+  "type": "Phosphorylation",
+  "agents": [
+   "STK11",
+   "SIRT1"
+  ],
+  "pmid": "34216621",
+  "source_api": "sparser",
+  "text": "Resveratrol-induced Sirt1 phosphorylation by LKB1 mediates mitochondrial metabolism.",
+  "tags": [
+   "correct",
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "-28607500178371974",
+  "source_hash": "301863577990930536",
+  "claim": "Complex(STK11, TP53)",
+  "type": "Complex",
+  "agents": [
+   "STK11",
+   "TP53"
+  ],
+  "pmid": "33995590",
+  "source_api": "sparser",
+  "text": "In this review, we will focus on the KRAS co-mutation with LKB1 or TP53 which forms the immune nature in LUAD, aiming to guide the ICI therapy for LUAD patients.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "18029837901634389",
+  "source_hash": "8071435615927562074",
+  "claim": "Complex(DCTN1, ALK)",
+  "type": "Complex",
+  "agents": [
+   "DCTN1",
+   "ALK"
+  ],
+  "pmid": "33994796",
+  "source_api": "sparser",
+  "text": "Interestingly, a patient with DCTN1-ALK gene fusion showed a partial response (\u221232%) to therapy. xref  DCTN1 - ALK fusions have been observed recurrently in multiple tumor types including spitz tumors, lung cancer and inflammatory myofibroblastic tumors. xref Shimada et al xref has characterized the DCTN1-ALK fusion protein and showed that it is a potential oncogene that can be used as a target for ALK tyrosine kinase inhibitors including crizotinib and alectinib.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "-13606367189801336",
+  "source_hash": "-3331024962814408785",
+  "claim": "Complex(ERBB2, WNT5A)",
+  "type": "Complex",
+  "agents": [
+   "ERBB2",
+   "WNT5A"
+  ],
+  "pmid": "32353937",
+  "source_api": "sparser",
+  "text": "Our results demonstrate that in utero exposure to low dose BPA promotes mammary tumorigenesis in MMTV-erbB2 mice through induction of ER-erbB2 crosstalk and mammary epithelial reprogramming, which advance our understanding of the mechanism associated with in utero exposure to BPA-induced breast cancer risk.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "-7060818716743916",
+  "source_hash": "-6426930253717241738",
+  "claim": "Complex(EGFR, RAD51)",
+  "type": "Complex",
+  "agents": [
+   "EGFR",
+   "RAD51"
+  ],
+  "pmid": "35478134",
+  "source_api": "sparser",
+  "text": "Our NGS analysis revealed that four patients had TPR-ROS1, EGFR-RAD51, and NCOA4-RET fusions and MET exon 14 skipping mutation, respectively, which can be treated with targeted therapy.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "18554202627539447",
+  "source_hash": "3489421365312197232",
+  "claim": "Complex(TKT, EGFR)",
+  "type": "Complex",
+  "agents": [
+   "TKT",
+   "EGFR"
+  ],
+  "pmid": "34923743",
+  "source_api": "sparser",
+  "text": "Although several small chemical compounds targeting EGFR-TK have been FDA-approved for treatment of such a cancer, the discovery of a new class of EGFR-TK inhibitors e.g., small peptides, is still desired.",
+  "tags": [
+   "entity_boundaries"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "29632789356898341",
+  "source_hash": "-391619849667594967",
+  "claim": "Complex(ECD, EGFR)",
+  "type": "Complex",
+  "agents": [
+   "ECD",
+   "EGFR"
+  ],
+  "pmid": "33424853",
+  "source_api": "sparser",
+  "text": "The yeast library after the 2 nd round was stained for the epitope-binning-based screening using either 100 nM or 10 nM monomeric His-tagged EGFR-ECD (produced in-house) respectively, followed by incubation with 200 nM of the chimeric FEB4-IgG1 antibody.",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "-35347707843774602",
+  "source_hash": "5778255243928497236",
+  "claim": "Complex(STRN, ALK)",
+  "type": "Complex",
+  "agents": [
+   "STRN",
+   "ALK"
+  ],
+  "pmid": "36439495",
+  "source_api": "sparser",
+  "text": "We presented the first case of a patient with PTC and STRN-ALK fusion to be treat effectively with alectinib.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "9495800423169447",
+  "source_hash": "-2358287401828182127",
+  "claim": "Complex(ROS1, FBXL17)",
+  "type": "Complex",
+  "agents": [
+   "ROS1",
+   "FBXL17"
+  ],
+  "pmid": "33204104",
+  "source_api": "sparser",
+  "text": "Presence of non-reciprocal/reciprocal ALK translocation was predictive for worse survival and greater likelihood of baseline brain metastases in first-line crizotinib treated NSCLC patients. xref In this case, we confirmed a patient with non-reciprocal/reciprocal ROS1 translocation ( ROS1-FBXL17 fusion that coexisted with the CD74-ROS1 fusion) had an excellent response to crizotinib.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "-34095893265185106",
+  "source_hash": "-7755443473348978075",
+  "claim": "Activation(lapatinib, ERBB2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "lapatinib",
+   "ERBB2"
+  ],
+  "pmid": "24393766",
+  "source_api": "reach",
+  "text": "Lapatinib, which targets EGFR and ErbB-2, is being examined in both a phase 0 study treating vestibular schwannomas (NCT00863122) and a phase II (NCT00973739) trial for its effectiveness in all NF2 related tumor types.",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "16986198018024784",
+  "source_hash": "-2511811353233116974",
+  "claim": "Activation(AKT1, CDH1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "AKT1",
+   "CDH1"
+  ],
+  "pmid": "28032860",
+  "source_api": "reach",
+  "text": "Blocking AKT1 reversed the increase of E-cadherin and decrease of Vimentin evoked by nuclear OPN, whereas AKT2 blockage failed to achieve this effect (XREF_FIG).",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "27431668941465171",
+  "source_hash": "-3703040171398265855",
+  "claim": "Activation(AKT1, TP53) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "AKT1",
+   "TP53"
+  ],
+  "pmid": "23267122",
+  "source_api": "reach",
+  "text": "Akt1 also targets the E3 ubiquitin ligase, HDM2 (the human homolog of MDM2), to promote the degradation of p53 87.",
+  "tags": [
+   "polarity",
+   "act_vs_amt"
+  ],
+  "label": "incorrect",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "1816153418861262",
+  "source_hash": "-1431277655769999950",
+  "claim": "Complex(PCDH10, EGFR)",
+  "type": "Complex",
+  "agents": [
+   "PCDH10",
+   "EGFR"
+  ],
+  "pmid": "33271263",
+  "source_api": "sparser",
+  "text": "A proteomics approach revealed that PCDH10 could interact with EGFR, which was further verified by co-immunoprecipitation.",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "brca",
+  "stmt_hash": "1816153418861262",
+  "source_hash": "2000328793508231346",
+  "claim": "Complex(PCDH10, EGFR)",
+  "type": "Complex",
+  "agents": [
+   "PCDH10",
+   "EGFR"
+  ],
+  "pmid": "33271263",
+  "source_api": "reach",
+  "text": "A proteomics approach revealed that PCDH10 could interact with EGFR, which was further verified by co-immunoprecipitation.",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "6214608965713302",
+  "source_hash": "1466804523043622485",
+  "claim": "Complex(BECN1, BCL2)",
+  "type": "Complex",
+  "agents": [
+   "BECN1",
+   "BCL2"
+  ],
+  "pmid": "24603327",
+  "source_api": "reach",
+  "text": "Previous studies have shown that formation of a Beclin1 and Bcl -2 complex may function as a rheostat that regulates autophagic capacity and ensures that autophagy levels remain within a homeostatic range.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-12984691792195215",
+  "source_hash": "2041853589478355104",
+  "claim": "Complex(FAS, FASLG)",
+  "type": "Complex",
+  "agents": [
+   "FAS",
+   "FASLG"
+  ],
+  "pmid": null,
+  "source_api": "sparser",
+  "text": "Under drug exposition, keratinocytes are stimulated to participate in immune response through TNF-\u03b1 and a rapid expression of ICAM-1 molecule, and then stimulate CD8+ T cells to produce IFN-\u03b3 and express FAS-FAS ligand in the epidermal basal layer to induce apoptosis of keratinocytes.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "23418291001234081",
+  "source_hash": "5609115804423374770",
+  "claim": "Activation(PI3K, SARS-CoV-2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "PI3K",
+   "SARS-CoV-2"
+  ],
+  "pmid": "33026649",
+  "source_api": "reach",
+  "text": "We showed that inhibition of the class III PI3-kinase involved in the initiation step of both canonical and non canonical autophagy potently suppressed SARS-CoV-2 at nano-molar level.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-13739929807660777",
+  "source_hash": "-6543925775649720319",
+  "claim": "Activation(triparanol, Cataract) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "triparanol",
+   "Cataract"
+  ],
+  "pmid": null,
+  "source_api": "reach",
+  "text": "Triparanol, a blood-cholesterol-lowering agent that inhibits cholesterol synthesis, also induces cataracts in rats.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "12898114570314111",
+  "source_hash": "-4921609684227946269",
+  "claim": "Palmitoylation(TP53, IFITM3)",
+  "type": "Palmitoylation",
+  "agents": [
+   "TP53",
+   "IFITM3"
+  ],
+  "pmid": "33108395",
+  "source_api": "sparser",
+  "text": "p53 up-regulates IFITM3 palmitoylation that is essential for IFITM3 protein stability.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-23232322363621777",
+  "source_hash": "-3142343167888141097",
+  "claim": "Inhibition(spironolactone, AR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "spironolactone",
+   "AR"
+  ],
+  "pmid": "20860880",
+  "source_api": "reach",
+  "text": "Because spironolactone blocks the androgen receptor, testosterone levels remain elevated in these patients (i.e. elevated free testosterone levels).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "11226318693923268",
+  "source_hash": "7594459841703130197",
+  "claim": "Inhibition(remdesivir, Nipah Virus) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "remdesivir",
+   "Nipah Virus"
+  ],
+  "pmid": "32531236",
+  "source_api": "eidos",
+  "text": "Subsequent research found that remdesivir was not only effective against Ebola virus , but also inhibits respiratory syncytial virus , coronavirus , nipah virus , and hendra virus ( Warren et al ., 2016 ) .",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "18929595286052409",
+  "source_hash": "2676317043924873590",
+  "claim": "Activation(ATP, CASP1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "ATP",
+   "CASP1"
+  ],
+  "pmid": "31777004",
+  "source_api": "reach",
+  "text": "Extracellular ATP activates the P2X7 receptor, induces caspase-1 activation, and produces IL-1\u03b2/IL-18 via the NOD-like receptor family pyrin domain-containing 3 (NLRP3) inflammasome.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-8208169611802913",
+  "source_hash": "-4015629916173309889",
+  "claim": "Inhibition(chloroquine, Coronavirus OC43, Human) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "chloroquine",
+   "Coronavirus OC43, Human"
+  ],
+  "pmid": "27381385",
+  "source_api": "reach",
+  "text": "We showed that chloroquine strongly inhibited HCoV-OC43 replication in vitro, with a 50% inhibitory concentration (IC50) of 0.33 muM.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-4512993489545200",
+  "source_hash": "-4639924848933143198",
+  "claim": "Activation(gallic acid, thioflavine T) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "gallic acid",
+   "thioflavine T"
+  ],
+  "pmid": "34712386",
+  "source_api": "reach",
+  "text": "In addition, GA also inhibited the protein damage and aggregation caused by AGEs as evident by reduced CR binding and ANS as well as ThT-specific fluorescence, which might be achieved via interaction of GA with glycation-susceptible sites of BSA.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-11028520672335107",
+  "source_hash": "-1941100215827566448",
+  "claim": "Activation(FBL, TP53) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "FBL",
+   "TP53"
+  ],
+  "pmid": "26060813",
+  "source_api": "reach",
+  "text": "siRNA-mediated knockdown of fibrillarin in cancer cells enhanced induction of tumor suppressor p53 protein.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-11028520672335107",
+  "source_hash": "-5232220171231343963",
+  "claim": "Activation(FBL, TP53) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "FBL",
+   "TP53"
+  ],
+  "pmid": "16917514",
+  "source_api": "reach",
+  "text": "Thus, the availability of fibrillarin to interact with ORF3 enables the spread of this virus in plants.There is increasing evidence that the nucleolus is a stress sensor and a controller of p53 function (Rubbi & Milner, 2003).",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "25111645330098288",
+  "source_hash": "1984914446122997100",
+  "claim": "DecreaseAmount(diethylstilbestrol, TRAF6)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "diethylstilbestrol",
+   "TRAF6"
+  ],
+  "pmid": "21041162",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "29908095842136599",
+  "source_hash": "8193508743455149765",
+  "claim": "Inhibition(serotonin, HTR2A) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "serotonin",
+   "HTR2A"
+  ],
+  "pmid": "9017762",
+  "source_api": "reach",
+  "text": "It is an antagonist of presynaptic alpha 2-adrenergic autoreceptors and heteroreceptors on both norepinephrine and serotonin (5-HT) presynaptic axons, plus is a potent antagonist of postsynaptic 5-HT2 and 5-HT3 receptors.",
+  "tags": [
+   "entity_boundaries"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "10227066134519761",
+  "source_hash": "-7026053486695219196",
+  "claim": "Inhibition(cyclosporin A, CD79A) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "cyclosporin A",
+   "CD79A"
+  ],
+  "pmid": "20654105",
+  "source_api": "reach",
+  "text": "These changes were not affected by insulin while CsA intervention significantly reduced aortic collagen content (BMH : 13 518 +/- 5440, P < 0.01 vs. STZ) and immunoglobulin deposition (BMH : IgG : 7584 +/- 4462; IgA : 6176 +/- 1900, all P < 0.01 vs. STZ).",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-22540697601315084",
+  "source_hash": "-1081148692568687788",
+  "claim": "IncreaseAmount(testosterone, AGRP)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "testosterone",
+   "AGRP"
+  ],
+  "pmid": "21418339",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "35963370348734774",
+  "source_hash": "-6250849308171422314",
+  "claim": "Complex(Fatty Acids, Nonesterified, Heart Rate)",
+  "type": "Complex",
+  "agents": [
+   "Fatty Acids, Nonesterified",
+   "Heart Rate"
+  ],
+  "pmid": "29378029",
+  "source_api": "sparser",
+  "text": "Nonesterified fatty acid (NEFA) concentration [NEFA-HR(2), Wako Chemical USA Inc., Richmond, VA] and blood urea nitrogen (BUN) concentration (BioAssay Systems, Hayward, CA) in serum were measured in duplicate per manufacturer\u2019s instructions.",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "35963370348734774",
+  "source_hash": "843844137944036387",
+  "claim": "Complex(Fatty Acids, Nonesterified, Heart Rate)",
+  "type": "Complex",
+  "agents": [
+   "Fatty Acids, Nonesterified",
+   "Heart Rate"
+  ],
+  "pmid": "33864446",
+  "source_api": "sparser",
+  "text": "Corticosterone and NEFAs were measured in final plasma using the Corticosterone ELISA kit (IBL International) and the NEFA-HR(2) kit (Wako).",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "35963370348734774",
+  "source_hash": "-8325550450218110091",
+  "claim": "Complex(Fatty Acids, Nonesterified, Heart Rate)",
+  "type": "Complex",
+  "agents": [
+   "Fatty Acids, Nonesterified",
+   "Heart Rate"
+  ],
+  "pmid": "35072627",
+  "source_api": "sparser",
+  "text": "Plasma non-esterified fatty acid (HR Series NEFA-HR, Wako) and triglyceride (L-Type Triglyceride M, Wako) levels were measured using enzymatic assays according to manufacturer's instructions.",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "35963370348734774",
+  "source_hash": "6391576462683438230",
+  "claim": "Complex(Fatty Acids, Nonesterified, Heart Rate)",
+  "type": "Complex",
+  "agents": [
+   "Fatty Acids, Nonesterified",
+   "Heart Rate"
+  ],
+  "pmid": "26476943",
+  "source_api": "sparser",
+  "text": "Glucose was analyzed with Glucose Autokit and NEFA were analyzed with a HR Series NEFA-HR (2) (Wako Diagnostics, Richmond, VA).",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "29630561992663508",
+  "source_hash": "759078389128665277",
+  "claim": "Inhibition(Immune Privilege, inflammatory response) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Immune Privilege",
+   "inflammatory response"
+  ],
+  "pmid": "33307874",
+  "source_api": "eidos",
+  "text": "Additionally , the retina offers accessibility for target cell delivery , as well as a relative immune privilege , which limits inflammatory response .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-3742269417950460",
+  "source_hash": "-1120566782623250922",
+  "claim": "IncreaseAmount(dexamethasone, CYP2E1)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "dexamethasone",
+   "CYP2E1"
+  ],
+  "pmid": "15965953",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-3742269417950460",
+  "source_hash": "4827372035026507580",
+  "claim": "IncreaseAmount(dexamethasone, CYP2E1)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "dexamethasone",
+   "CYP2E1"
+  ],
+  "pmid": "20501703",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other",
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-3742269417950460",
+  "source_hash": "1984914446122997100",
+  "claim": "IncreaseAmount(dexamethasone, CYP2E1)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "dexamethasone",
+   "CYP2E1"
+  ],
+  "pmid": "21041162",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-3742269417950460",
+  "source_hash": "8540546538632543387",
+  "claim": "IncreaseAmount(dexamethasone, CYP2E1)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "dexamethasone",
+   "CYP2E1"
+  ],
+  "pmid": "14618091",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-3742269417950460",
+  "source_hash": "-3903546014790340152",
+  "claim": "IncreaseAmount(dexamethasone, CYP2E1)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "dexamethasone",
+   "CYP2E1"
+  ],
+  "pmid": "20607812",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "2285395685594043",
+  "source_hash": "439972036922210641",
+  "claim": "Inhibition(Tea, skeletal muscle atrophy) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Tea",
+   "skeletal muscle atrophy"
+  ],
+  "pmid": "23535871",
+  "source_api": "reach",
+  "text": "Moreover, epigallocatechin-3-gallate, the principal polyphenolic component in green tea, was shown to regulate NF-\u03baB and attenuate skeletal muscle atrophy in cancer cachexia (Wang et al. 2011).",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "2285395685594043",
+  "source_hash": "3649683736137420238",
+  "claim": "Inhibition(Tea, skeletal muscle atrophy) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Tea",
+   "skeletal muscle atrophy"
+  ],
+  "pmid": "23535871",
+  "source_api": "reach",
+  "text": "Moreover, epigallocatechin-3-gallate, the principal polyphenolic component in green tea, was shown to regulate NF-jB and attenuate skeletal muscle atrophy in cancer cachexia (Wang et al. 2011) .",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "8704329359574794",
+  "source_hash": "-7848092993043492869",
+  "claim": "Activation(protein sumoylation, chromosome separation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "protein sumoylation",
+   "chromosome separation"
+  ],
+  "pmid": "17763827",
+  "source_api": "eidos",
+  "text": "Taken together , it seems that sumoylation promotes chromosome separation whereas desumoylation helps with cohesion .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-26593003565290521",
+  "source_hash": "-8875141012705770035",
+  "claim": "Activation(Ageism, Attitude) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Ageism",
+   "Attitude"
+  ],
+  "pmid": "32677711",
+  "source_api": "eidos",
+  "text": "Ageism contributes to attitudes that older persons are expendable .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-23416308253291274",
+  "source_hash": "8392853618361769346",
+  "claim": "Activation(Methods, Movement) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Methods",
+   "Movement"
+  ],
+  "pmid": "33251320",
+  "source_api": "eidos",
+  "text": "Even though the method allows small movements , the reliability of the RSS links with large noise makes the method unstable for measuring respiration .",
+  "tags": [
+   "other",
+   "other",
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "15707835964433664",
+  "source_hash": "-6266221510801204975",
+  "claim": "Phosphorylation(bleomycin, GSK3B)",
+  "type": "Phosphorylation",
+  "agents": [
+   "bleomycin",
+   "GSK3B"
+  ],
+  "pmid": "19429264",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-33832565839654710",
+  "source_hash": "-6114304309482853520",
+  "claim": "Complex(PTF1A, NFKB2)",
+  "type": "Complex",
+  "agents": [
+   "PTF1A",
+   "NFKB2"
+  ],
+  "pmid": "21182542",
+  "source_api": "sparser",
+  "text": "The G allele at this acceptor site retains the splice site and is associated with high enzyme activity p46, whereas the A allele (AA at acceptor site) ablates the splice site and is associated with low enzyme activity p48 and p52.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-33832565839654710",
+  "source_hash": "2951327918838237351",
+  "claim": "Complex(PTF1A, NFKB2)",
+  "type": "Complex",
+  "agents": [
+   "PTF1A",
+   "NFKB2"
+  ],
+  "pmid": "22710942",
+  "source_api": "sparser",
+  "text": "Splicing occurs further downstream, resulting in two mRNA forms, designated p48 and p52, which are associated with lower OAS enzymatic activity.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-17406301501447251",
+  "source_hash": "2767057147398532321",
+  "claim": "IncreaseAmount(indometacin, RTN2)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "indometacin",
+   "RTN2"
+  ],
+  "pmid": "28628672",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-32565448977885499",
+  "source_hash": "-3289707139760429933",
+  "claim": "Activation(ACE2, control) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "ACE2",
+   "control"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "ACE2 activity was reduced in renal cortex by nephrectomy ; ramipril restored ACE2 activity to control levels .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-606162906456263",
+  "source_hash": "6128146799704448146",
+  "claim": "Inhibition(Fishes, Hypertension) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Fishes",
+   "Hypertension"
+  ],
+  "pmid": "15736910",
+  "source_api": "reach",
+  "text": "Perfusion with fish oil attenuated the hypertension induced by calcium ionophore (102) .",
+  "tags": [
+   "entity_boundaries"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "5029889905031947",
+  "source_hash": "5678220092543622405",
+  "claim": "DecreaseAmount(SRCIN1, SLC6A2)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "SRCIN1",
+   "SLC6A2"
+  ],
+  "pmid": "32581816",
+  "source_api": "reach",
+  "text": "This is the case of the therapeutic peptide P140, which has been tested in clinical trials (Zimmer et al., 2013) and prevents NET release in vitro (Bendorius et al., 2018).",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-25142130263359825",
+  "source_hash": "-2795322640272683437",
+  "claim": "Activation(Bacteria, Anaerobic, Lung abscess) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Bacteria, Anaerobic",
+   "Lung abscess"
+  ],
+  "pmid": "15555826",
+  "source_api": "eidos",
+  "text": "Anaerobic bacteria that dominate in the oropharyngeal flora are relatively common causes of aspiration pneumonia and lung abscess .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-20772871591009389",
+  "source_hash": "667616163573690134",
+  "claim": "IncreaseAmount(NFASC, BECN1)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "NFASC",
+   "BECN1"
+  ],
+  "pmid": "22889221",
+  "source_api": "reach",
+  "text": "NF\u2010\u03baB p65 also directly regulates Beclin 1 expression 110.",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "17589369432081522",
+  "source_hash": "4346977007358090547",
+  "claim": "Activation(Social Work, Population Health) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Social Work",
+   "Population Health"
+  ],
+  "pmid": "33849498",
+  "source_api": "eidos",
+  "text": "Accordingly , efforts that link health care , public health , and social services are likely to improve population health and reduce health disparities .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-23496112668779813",
+  "source_hash": "-3880886040452096970",
+  "claim": "Activation(CDKN1A, NOS3) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "CDKN1A",
+   "NOS3"
+  ],
+  "pmid": "32289098",
+  "source_api": "reach",
+  "text": "In the heart, miR-24 has been reported to target BIM and junctophilin-2 in cardiomyocytes, and targeting transcription factor GATA2, p21-activated kinase PAK4, and eNOS in endothelial cells (36) .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-21521733214288393",
+  "source_hash": "9026713563182464575",
+  "claim": "Inhibition(Kidney, inflammatory response) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Kidney",
+   "inflammatory response"
+  ],
+  "pmid": "34977874",
+  "source_api": "eidos",
+  "text": "In liver , lung , kidney , and intestinal diseases , blocking necroptosis can reduce inflammation and contribute to reducing damage and protecting organs .",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-33190855319543330",
+  "source_hash": "4775839551285467271",
+  "claim": "Inhibition(SP, ACE2) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "SP",
+   "ACE2"
+  ],
+  "pmid": null,
+  "source_api": "reach",
+  "text": "Therefore, in the set of similar assays to assess activation of Nlrp3 inflammasome by glow assay, we blocked the interaction of SP with ACE2 on the surface of cells by preincubation SP with rhACE2 and blocked TLR4 receptor on the surface of cells by employing specific TLR4 inhibitor TAC-242.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-15801322979934392",
+  "source_hash": "-5234213463641225662",
+  "claim": "Activation(L-alanine, Hemoglobin subunit beta-) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "L-alanine",
+   "Hemoglobin subunit beta-"
+  ],
+  "pmid": "1847119",
+  "source_api": "reach",
+  "text": "L-alanine, in contrast to L-glutamine, stimulated electrogenic Na \u00f7 flux, via an increase in mucosal-toserosal Na \u00f7 flux, but did not alter mucosal-to-serosal or net C1-fluxes.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "15044621361683694",
+  "source_hash": "-6750504166064876148",
+  "claim": "Inhibition(sugammadex, rocuronium) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "sugammadex",
+   "rocuronium"
+  ],
+  "pmid": "26174308",
+  "source_api": "reach",
+  "text": "Sugammadex was used to antagonise the neuromuscular block attributable to rocuronium.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "21872023939408373",
+  "source_hash": "7445835651799022132",
+  "claim": "Activation(ACE2, CX3CL1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "ACE2",
+   "CX3CL1"
+  ],
+  "pmid": "33836338",
+  "source_api": "reach",
+  "text": "Additionally, there is in vivo evidence that ACE2 depletion induces a robust upregulation of CX3CL1 XREF_BIBR HypothesisA potential pathophysiological mechanism of SARS-CoV-2 infection in endothelial cells could be the blocking or neutralization of the natural function of the ACE2 receptor after endocytosis of viral particles.",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "8944596985225725",
+  "source_hash": "-6935494332830466303",
+  "claim": "Activation(RCHY1, MYC) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "RCHY1",
+   "MYC"
+  ],
+  "pmid": "35563824",
+  "source_api": "reach",
+  "text": "Later, as was described above, we demonstrated that Pirh2 positively regulates the c-Myc protein by promoting the degradation of its negative regulator, HuR, which is often overexpressed in lung cancers.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "21882241700396942",
+  "source_hash": "-3252805553057029471",
+  "claim": "DecreaseAmount(all-trans-retinoic acid, PPIF)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "all-trans-retinoic acid",
+   "PPIF"
+  ],
+  "pmid": "23724009",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "33763274498239064",
+  "source_hash": "3316063305649789253",
+  "claim": "Inhibition(IL1R1, dopamine) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "IL1R1",
+   "dopamine"
+  ],
+  "pmid": "34489558",
+  "source_api": "reach",
+  "text": "More interestingly, systemic antagonism of IL-1R attenuated inflammatory stress and TDP-43 pathology within these same DA neurons.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-18823737829133782",
+  "source_hash": "9146644976727715647",
+  "claim": "IncreaseAmount(ACE2, TMPRSS2)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "ACE2",
+   "TMPRSS2"
+  ],
+  "pmid": "32422146",
+  "source_api": "reach",
+  "text": "370Our study has several strengths: Using airway epithelial cells from well-371 phenotyped atopic, non-asthma and asthmatic participants from our own laboratory, we 372 have shown that IL-13: 1) suppresses ACE2 gene expression and 2) increases 373 TMPRSS2 expression.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-34385356282308355",
+  "source_hash": "277541771625098244",
+  "claim": "Complex(DYNLT1, DYNLL1)",
+  "type": "Complex",
+  "agents": [
+   "DYNLT1",
+   "DYNLL1"
+  ],
+  "pmid": "21777384",
+  "source_api": "sparser",
+  "text": "It is generally assumed that most of the cellular and viral polypeptides that also bind to DYNLT1 or DYNLL1 have protein stretches with similarities to these intermediate chain sequences and bind in a similar fashion [25-28].",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-34385356282308355",
+  "source_hash": "2300823342035242119",
+  "claim": "Complex(DYNLT1, DYNLL1)",
+  "type": "Complex",
+  "agents": [
+   "DYNLT1",
+   "DYNLL1"
+  ],
+  "pmid": "21777384",
+  "source_api": "sparser",
+  "text": "The proteins that bind to either DYNLL1 or DYNLT1 do so through polypeptide stretches that adopt an extended b-strand conformation that inserts into the ligand binding grooves.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-34385356282308355",
+  "source_hash": "-1916154826024945067",
+  "claim": "Complex(DYNLT1, DYNLL1)",
+  "type": "Complex",
+  "agents": [
+   "DYNLT1",
+   "DYNLL1"
+  ],
+  "pmid": "21777384",
+  "source_api": "sparser",
+  "text": "It is generally assumed that most of the cellular and viral polypeptides that also bind to DYNLT1 or DYNLL1 have protein stretches with similarities to these intermediate chain sequences and bind in a similar fashion [25, 26, 27, 28].",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-34385356282308355",
+  "source_hash": "-4116190097937002137",
+  "claim": "Complex(DYNLT1, DYNLL1)",
+  "type": "Complex",
+  "agents": [
+   "DYNLT1",
+   "DYNLL1"
+  ],
+  "pmid": "21777384",
+  "source_api": "sparser",
+  "text": "In human cells, the DYNLT1 and DYNLL1 homodimers bind to LGMAKITQVDF and KETQTP motifs respectively, both contiguously positioned in the intermediate chain sequence in which they adopt an extended conformation (Fig. 1) [19, 20, 23, 24].",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-34385356282308355",
+  "source_hash": "-1266172391067468301",
+  "claim": "Complex(DYNLT1, DYNLL1)",
+  "type": "Complex",
+  "agents": [
+   "DYNLT1",
+   "DYNLL1"
+  ],
+  "pmid": "21777384",
+  "source_api": "sparser",
+  "text": "The proteins that bind to either DYNLL1 or DYNLT1 do so through polypeptide stretches that adopt an extended \u03b2\u2010strand conformation that inserts into the ligand binding grooves.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "27049552671564742",
+  "source_hash": "4282230809144390886",
+  "claim": "Activation(Neoplasms, PAH) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Neoplasms",
+   "PAH"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "In a cancer patient , unique etiologies such as myeloproliferative disorders , tyrosine kinase inhibitors , or tumor emboli may result in PH .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-21524321211936794",
+  "source_hash": "-5991444089067534677",
+  "claim": "Activation(triglyceride, Infections) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "triglyceride",
+   "Infections"
+  ],
+  "pmid": "28831223",
+  "source_api": "reach",
+  "text": "The lipolysis of fat tissue along with increase in the concentration of de novo synthesized fatty acids during inflammation and infection increase triglyceride production in the liver and consequently increases VLDL secretion.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-21524321211936794",
+  "source_hash": "3204218607794879255",
+  "claim": "Activation(triglyceride, Infections) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "triglyceride",
+   "Infections"
+  ],
+  "pmid": "28831223",
+  "source_api": "reach",
+  "text": "In our study, total cholesterol levels were also low in diarrheic calves; most probably occurs due to inflammatory reaction and/or protein-losing enteropathy.The lipolysis of fat tissue along with increase in the concentration of de novo synthesized fatty acids during inflammation and infection increase triglyceride production in the liver and consequently increases VLDL secretion.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "11509157767409721",
+  "source_hash": "1010899184275941739",
+  "claim": "Inhibition(complication, Blood Coagulation Disorders) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "complication",
+   "Blood Coagulation Disorders"
+  ],
+  "pmid": "32794415",
+  "source_api": "eidos",
+  "text": "These complications are difficult to treat and may lead to coagulopathy and death .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "18059222166013034",
+  "source_hash": "7788142995383689015",
+  "claim": "Activation(OAZ1, ODC1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "OAZ1",
+   "ODC1"
+  ],
+  "pmid": "22715123",
+  "source_api": "reach",
+  "text": "Ornithine decarboxylase (ODC) catalyzes the first step in polyamine biosynthesis, while OAZ downregulates polyamine synthesis by stimulating ubiquitin\u2010independent degradation of ODC by the proteasome.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "18059222166013034",
+  "source_hash": "555852137905668220",
+  "claim": "Activation(OAZ1, ODC1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "OAZ1",
+   "ODC1"
+  ],
+  "pmid": "22715123",
+  "source_api": "reach",
+  "text": "Ornithine decarboxylase (ODC) catalyzes the first step in polyamine biosynthesis, while OAZ downregulates polyamine synthesis by stimulating ubiquitin independent degradation of ODC by the proteasome.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "10070440961278278",
+  "source_hash": "7425105005336280238",
+  "claim": "Activation(Lung Injury, wzzB) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Lung Injury",
+   "wzzB"
+  ],
+  "pmid": "11548181",
+  "source_api": "reach",
+  "text": "This reduction in lung injury may reduce the incidence or severity of CLD [18] .",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-3241181424943545",
+  "source_hash": "5756950071300084666",
+  "claim": "Inhibition(SIGMAR1, CREB) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "SIGMAR1",
+   "CREB"
+  ],
+  "pmid": "33203971",
+  "source_api": "reach",
+  "text": "Data are expressed as mean +/- SEM.METH-induced inhibition of Sigmar1 underlies CREB and pCREB-Ser 133/Fis1 axis attenuation in cardiomyocytes.",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-15483743919830806",
+  "source_hash": "-7433552267135039320",
+  "claim": "Inhibition(ruxolitinib, MAP2K3) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "ruxolitinib",
+   "MAP2K3"
+  ],
+  "pmid": "22037378",
+  "source_api": "tas",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-19217711549191049",
+  "source_hash": "4819512023675812655",
+  "claim": "Activation(temozolomide, CASP9) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "temozolomide",
+   "CASP9"
+  ],
+  "pmid": "24126416",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "7384579158220963",
+  "source_hash": "6012760882571376692",
+  "claim": "Complex(GNB4, YP_009227203)",
+  "type": "Complex",
+  "agents": [
+   "GNB4",
+   "YP_009227203"
+  ],
+  "pmid": "30037810",
+  "source_api": "virhostnet",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-31750786023817244",
+  "source_hash": "-6164206339050748939",
+  "claim": "IncreaseAmount(ACE2, CX3CL1)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "ACE2",
+   "CX3CL1"
+  ],
+  "pmid": "33836338",
+  "source_api": "reach",
+  "text": "However, as mentioned early, ACE2 deficiency triggers an increase in the expression of CX3CL1 in mice XREF_BIBR and coronavirus spike protein induces downregulation of ACE2 in the cell membrane XREF_BIBR, XREF_BIBR, therefore it is plausible that a mechanistic link exists between SARS-CoV-2 infection and CX3CL1 upregulation in endothelial cells.",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "29330014481641329",
+  "source_hash": "-1054304141550143218",
+  "claim": "DecreaseAmount(sulfasalazine, XDH)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "sulfasalazine",
+   "XDH"
+  ],
+  "pmid": "3840323",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-20896137304456315",
+  "source_hash": "-959132522109649336",
+  "claim": "Inhibition(nickel atom, nucleic acid) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "nickel atom",
+   "nucleic acid"
+  ],
+  "pmid": "33204399",
+  "source_api": "eidos",
+  "text": "Inhibition of NA Activity by RVS and Its Fractions NI is recognized as a quality anti-influenza drug target that prevents progeny virions from being released from infected cells .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "14743588399019044",
+  "source_hash": "7140411414575782843",
+  "claim": "Activation(Fever, ACSM3) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Fever",
+   "ACSM3"
+  ],
+  "pmid": "34035029",
+  "source_api": "eidos",
+  "text": "Progressive pain , fever or decreased passive ROM following vaccination should raise concern for SA .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "17147676610448207",
+  "source_hash": "-505978176597760057",
+  "claim": "Activation(Medical Errors, Quality of Health Care) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Medical Errors",
+   "Quality of Health Care"
+  ],
+  "pmid": "34721196",
+  "source_api": "eidos",
+  "text": "Many studies showed that a low level of happiness ( unhappiness ) not only affects the personal life and subjective well-being of physicians , but also impacts the healthcare quality that occurs due to medical errors or inefficacy ( Wallace et al ., 2009 ; Hall et al ., 2016 ; Dewa et al ., 2017 ) .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "10533701298183917",
+  "source_hash": "7498114866976514244",
+  "claim": "Activation(Thr-Thr, B cell proliferation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Thr-Thr",
+   "B cell proliferation"
+  ],
+  "pmid": "21708931",
+  "source_api": "reach",
+  "text": "A booster vaccination of tetanus toxoid (TT) in these mice induced human T and B cell proliferation, TT-specific IFN-\ue067 secretion in human CD4 and CD8 T cells, and serum anti-TT-specific human antibody in vivo (Fig. 2 C) .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-20837690831622059",
+  "source_hash": "-7890284244898996005",
+  "claim": "Activation(Purpura, Thrombocytopenic, Idiopathic, activating antibodies) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Purpura, Thrombocytopenic, Idiopathic",
+   "activating antibodies"
+  ],
+  "pmid": "34769454",
+  "source_api": "reach",
+  "text": "Such findings not only led the authors to confirm a causal link between vaccination with ChAdOx1 nCov-19 and the development of immune thrombocytopenia mediated by platelet-activating antibodies against Platelet Factor 4 (PF4), but also allowed the production of a few hypotheses on its pathogenicity.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "11814127194431385",
+  "source_hash": "-7851731820191327170",
+  "claim": "Activation(cyclohexyl isocyanate, cyclohexyl isocyanate) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "cyclohexyl isocyanate",
+   "cyclohexyl isocyanate"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "In the case of the association 218 between two variables , when the result of the Chi 2 - Square test was positive , that is to 219 say , the variables were dependent on , or associated to one another , a standardized 220 residuals analysis was carried out .",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-1547834400599104",
+  "source_hash": "-701311525272774738",
+  "claim": "Inhibition(transcription, DNA-templated, Recombination, Genetic) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "transcription, DNA-templated",
+   "Recombination, Genetic"
+  ],
+  "pmid": "23770275",
+  "source_api": "eidos",
+  "text": "Second , their unique random template switching mediated by a ' copy-choice ' mechanism during RNA replication in which discontinuous RNA transcription and the presence of full length and subgenomic negative-strand RNAs lead to frequent strand switching and recombination between viral genomes and subgenomic replication complexes .",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-27580018488723849",
+  "source_hash": "1787688693948284588",
+  "claim": "Activation(luciferin, Fluorescence) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "luciferin",
+   "Fluorescence"
+  ],
+  "pmid": "32845436",
+  "source_api": "eidos",
+  "text": "ATP was detected in the alveolar cells by catalyzing luciferin to produce fluorescence with the enhanced ATP test kit ( S0027 ) ( Beyotime Biotechnology Co ., Ltd ., China ) .",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "33606393639483346",
+  "source_hash": "-1674096465158999398",
+  "claim": "DecreaseAmount(ANPEP, ANPEP)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "ANPEP",
+   "ANPEP"
+  ],
+  "pmid": "16216010",
+  "source_api": "reach",
+  "text": "The detailed molecular mechanisms underlying these effects are however yet unclear.Importantly, the requirement for APN in these processes has been mostly confirmed with studies in which APN/CD13 expression was blocked by neutralizing CD13 antibodies 20, 285, 303, 309, 310 or antisense CD13 oligonucleotides, 20, 41, 352 or enhanced by the use of CD13 transfectants.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "10172173244299815",
+  "source_hash": "-7380348397436043502",
+  "claim": "Activation(NIH, CENPV) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NIH",
+   "CENPV"
+  ],
+  "pmid": "34922769",
+  "source_api": "reach",
+  "text": "was supported in part by the NIH/NCI Cancer Center Support Grant P30 CA008748 (Memorial Sloan Kettering Cancer Center support group).",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "13843997075125622",
+  "source_hash": "-5825367705561316450",
+  "claim": "Complex(YARS1, FUS)",
+  "type": "Complex",
+  "agents": [
+   "YARS1",
+   "FUS"
+  ],
+  "pmid": "34793227",
+  "source_api": "sparser",
+  "text": "Consistent with our interpretation of the density, cryo-EM data of free TyrRS ( xref ) matched the density observed in the center of the BMV TLS-TyrRS complex ( xref , cyan box).",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-3468044475569831",
+  "source_hash": "-3929912718685162008",
+  "claim": "Activation(Locustatachykinin-1, response to drug) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Locustatachykinin-1",
+   "response to drug"
+  ],
+  "pmid": "32370748",
+  "source_api": "reach",
+  "text": "Single TKI therapy also elicits adaptive responses and drug resistance, and co-targeting receptors of the tyrosine kinase family are promising for overcoming TKI-related drug resistance and increasing treatment efficacy.",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-1593088450296745",
+  "source_hash": "-6844316133839415621",
+  "claim": "Activation(DNAAF1, imidacloprid) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "DNAAF1",
+   "imidacloprid"
+  ],
+  "pmid": "35536370",
+  "source_api": "reach",
+  "text": "Of note, all samples collected for SWT event 2 produced detectable concentrations of imidacloprid.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "23130932982060049",
+  "source_hash": "136918767806766070",
+  "claim": "Inhibition(CD276, Recurrent infections) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "CD276",
+   "Recurrent infections"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "This is associated with loss of co-stimulatory molecules that may increase susceptibility to infection [ 8] .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-20331957764660140",
+  "source_hash": "-4445818738566470813",
+  "claim": "Inhibition(dexamethasone, succinic acid) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "dexamethasone",
+   "succinic acid"
+  ],
+  "pmid": "33604264",
+  "source_api": "reach",
+  "text": "After admission, the patient was administered adenosylmethionine succinate, reduced glutathione to protect the liver, tenofovir (as an antiviral), and a small dose of dexamethasone (10 mg q.d. for 3 days) to promote fetal lung maturation and reduce systemic inflammation.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-8731605335894667",
+  "source_hash": "-6735431209408188726",
+  "claim": "IncreaseAmount(rotenone, ATF6)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "rotenone",
+   "ATF6"
+  ],
+  "pmid": "30141137",
+  "source_api": "ctd",
+  "text": "",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-8482445553706327",
+  "source_hash": "-9103568199358757117",
+  "claim": "IncreaseAmount(citral, IL18)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "citral",
+   "IL18"
+  ],
+  "pmid": null,
+  "source_api": "reach",
+  "text": "EGCG, citral, and baicalein downregulate NLRP3 levels by decreasing ROS, thereby reducing IL-1\u03b2 and IL-18 secretion.When externally stimulated, TLR signaling activates the transcription factor nuclear factor \u03baB (NF-\u03baB), upregulates NLRP3 expression, and promotes the production of the proinflammatory cytokines pro-IL-1\u03b2 and pro-IL-18 in LN (Yi et al., 2017; Zhang et al., 2018).",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-32599288995876430",
+  "source_hash": "8089699899598256953",
+  "claim": "Activation(NF-\u03bab signal, COVID-19) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NF-\u03bab signal",
+   "COVID-19"
+  ],
+  "pmid": "36352845",
+  "source_api": "reach",
+  "text": "NF-\u03bab signal promotes the production and signal transduction of tumor necrosis factor-\u03b1 and interleukin-6 in COVID-19 (44).",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-13583790782998733",
+  "source_hash": "3484401416815227939",
+  "claim": "Activation(CSF2, Neurotoxicity Syndromes) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "CSF2",
+   "Neurotoxicity Syndromes"
+  ],
+  "pmid": "33780166",
+  "source_api": "eidos",
+  "text": "79  Yet , its role in the management of associated neurological manifestations remains controversial , as it may lead to increased IL-6 levels in the CSF , which may exacerbate neurotoxicity .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-1097190423050031",
+  "source_hash": "3693205317786266137",
+  "claim": "Activation(cidofovir anhydrous, Mortality) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "cidofovir anhydrous",
+   "Mortality"
+  ],
+  "pmid": "27359248",
+  "source_api": "eidos",
+  "text": "Canine distemper virus ( CDV ) , feline panleukopenia virus ( FPV ) and canine parvovirus ( CP ) ( Table 1 ) are all highly contagious and cause significant morbidity and mortality in susceptible carnivore species .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-1097190423050031",
+  "source_hash": "6559311568335100063",
+  "claim": "Activation(cidofovir anhydrous, Mortality) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "cidofovir anhydrous",
+   "Mortality"
+  ],
+  "pmid": "32962130",
+  "source_api": "eidos",
+  "text": "For example , Babesia parasites , Mycobacterium bovis ( a bacteria known for causing tuberculosis ) , canine distemper virus ( CDV ) , canine parvovirus ( CP ) , and feline panleukopenia virus ( FPLV ) ( Table 1 ) are all highly contagious and cause significant morbidity and mortality in susceptible carnivore species .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-1097190423050031",
+  "source_hash": "-8169759796398494893",
+  "claim": "Activation(cidofovir anhydrous, Mortality) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "cidofovir anhydrous",
+   "Mortality"
+  ],
+  "pmid": "26179635",
+  "source_api": "eidos",
+  "text": "Canine distemper virus ( CDV ) is one of the most important viral pathogens in domestic dogs and causes high morbidity and mortality worldwide , particularly in unvaccinated dogs or dogs with incomplete vaccination [ 1 ] .",
+  "tags": [
+   "other"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-19420200986468140",
+  "source_hash": "3900185975294150953",
+  "claim": "Inhibition(General Surgery, QPCT) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "General Surgery",
+   "QPCT"
+  ],
+  "pmid": "33061857",
+  "source_api": "eidos",
+  "text": "However , severe local injury , vascular disease or surgery may cause not only ECs damage , but also SET / EVT damage that releases TF .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-8420389304453881",
+  "source_hash": "7159916758635703976",
+  "claim": "Activation(IL6, Cathepsin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IL6",
+   "Cathepsin"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "IL-6 upregulates cathepsin L production [ 8] , which then cleaves the virus , enabling it to infect pulmonary epithelial 8 cells [ 7 ] .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-22074850596686651",
+  "source_hash": "3362719338327631520",
+  "claim": "Activation(DDX58, IFNB1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "DDX58",
+   "IFNB1"
+  ],
+  "pmid": "23220072",
+  "source_api": "reach",
+  "text": "RIG-I stimulates the production of IFNbeta, which is essential for protection against influenza, because it orchestrates the production of antiviral interferon stimulated genes (ISGs).",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-22074850596686651",
+  "source_hash": "-695731918412237942",
+  "claim": "Activation(DDX58, IFNB1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "DDX58",
+   "IFNB1"
+  ],
+  "pmid": "24260525",
+  "source_api": "reach",
+  "text": "As shown in XREF_FIG, overexpression of RIG-I, IPS-1, TRAF2, or TRAF6 significantly activated IFN-beta promoter compared with cells transfected with an empty vector control.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-16596118628219379",
+  "source_hash": "-6229174569967277699",
+  "claim": "Activation(IFNA, TRIM21) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNA",
+   "TRIM21"
+  ],
+  "pmid": "26497531",
+  "source_api": "reach",
+  "text": "Upon infection of HeLa cells, protection from infection was found to correlate with the level of TRIM21 expression, as depletion of TRIM21 gave high infection levels while upregulation of TRIM21 by IFN-\u03b1 stimulation increased ADIN (32).",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-7271312789241014",
+  "source_hash": "8810204594167046034",
+  "claim": "Activation(AP1, IFNA) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "AP1",
+   "IFNA"
+  ],
+  "pmid": "22590680",
+  "source_api": "reach",
+  "text": "Once in the nucleus, the active form of IRF3 or IRF7, NF-kappaB, AP-1, together with other co-transcription factors, such as CREB binding protein (CBP) form an IFN enhanceosome to produce IFN-beta and IFN-alpha [XREF_BIBR].",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "36006616268820357",
+  "source_hash": "2848587269897066031",
+  "claim": "Inhibition(methanol, carrageenan) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "methanol",
+   "carrageenan"
+  ],
+  "pmid": "21749378",
+  "source_api": "reach",
+  "text": "[97] Another study with different Bupleurum species from Spain showed that the methanol extract of B. gibraltaricum and its isolated saponin (saikosaponin I) decreased carrageenan-induced inflammatory oedema in a rat hindpaw model by 50% at 5 h after intraperitoneal injection of 150 and 50 mg/kg methanolic extracts and the isolated substance, respectively.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-18425193473488715",
+  "source_hash": "6822872953937060",
+  "claim": "Activation(selenium atom, IFNG) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "selenium atom",
+   "IFNG"
+  ],
+  "pmid": "32334392",
+  "source_api": "reach",
+  "text": "Selenium supplementation increased plasma selenium concentrations, and lymphocyte phospholipid and cytosolic glutathione peroxidase activities, the cellular immune response was increased (increased IFN-gamma and other cytokines), with an earlier peak T-cell proliferation, and an increase in T-helper cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-20095856845760100",
+  "source_hash": "4902763309876423930",
+  "claim": "Activation(Angiotensin II Type 1 Receptor Blockers, ACE2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Angiotensin II Type 1 Receptor Blockers",
+   "ACE2"
+  ],
+  "pmid": "32304747",
+  "source_api": "reach",
+  "text": "This information supports the hypothesis of a protective effect of ARBs in older individuals, at risk of COVID-19 [XREF_BIBR] Feng and colleagues [XREF_BIBR] are correct when they point out that ARB treatment increases ACE2 in possible SARS-CoV-2 comorbidities for 2019-nCoV infection such as hypertension and diabetes [XREF_BIBR].",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-19003662110841913",
+  "source_hash": "1349873774506127021",
+  "claim": "Activation(IL1B, Trypsin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IL1B",
+   "Trypsin"
+  ],
+  "pmid": "27714503",
+  "source_api": "eidos",
+  "text": "Our results add support to these findings and confirm that IL-1b upregulates trypsin in the presence of IL-6 and / or TNF-a .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "15108864299385019",
+  "source_hash": "-8297562552656824560",
+  "claim": "Inhibition(Omalizumab, TGFB) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Omalizumab",
+   "TGFB"
+  ],
+  "pmid": "33419185",
+  "source_api": "eidos",
+  "text": "Alongside this , other studies also reported that omalizumab significantly attenuated the production of TGF-beta by bronchial epithelial cells [ 38 ] as well as induced a reduction effect on MMP-9 serum level [ 39 ] ( Table 2 ) .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "5883889123880247",
+  "source_hash": "-2846883778392564558",
+  "claim": "Inhibition(X, IFNB1) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "X",
+   "IFNB1"
+  ],
+  "pmid": "21847386",
+  "source_api": "reach",
+  "text": "The HBV X protein (HBx) was recently found to inhibit IFN-beta production by interacting with MAVS, leading to its ubiquitination and proteasomal degradation.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-33505612577591274",
+  "source_hash": "-8698918099409973437",
+  "claim": "Activation(inflammatory response, Middle East Respiratory Syndrome Coronavirus) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "inflammatory response",
+   "Middle East Respiratory Syndrome Coronavirus"
+  ],
+  "pmid": "31942559",
+  "source_api": "reach",
+  "text": "It is possible that the relatively robust pulmonary inflammatory response in mice may have promoted MERS-CoV replication, causing increased pulmonary viral loads in the mice.36,22TA B L E 2 Pathological changes in the lungs of mice after Middle East respiratory syndrome coronavirus infection-46  Patients with severe illness progress rapidly to acute respiratory failure and even death.",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-15288048959253360",
+  "source_hash": "685664434524764878",
+  "claim": "Activation(pioglitazone, IL4) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "pioglitazone",
+   "IL4"
+  ],
+  "pmid": "32344313",
+  "source_api": "reach",
+  "text": "It has also been reported that pioglitazone inhibits the secretion of pro inflammatory cytokines (e.g. IL-1b, IL-6, and IL-8) and can increase the anti-inflammatory ones (e.g. IL-4 and IL-10) in astrocytes stimulated with lipopolysaccharide XREF_BIBR.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-8600365856241065",
+  "source_hash": "8935852922413337863",
+  "claim": "Activation(TP53, Interferon) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TP53",
+   "Interferon"
+  ],
+  "pmid": "25505178",
+  "source_api": "reach",
+  "text": "p53 degradation by a coronavirus papain like protease suppresses type I interferon signaling.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-1176775995130880",
+  "source_hash": "-6259381543783204789",
+  "claim": "Activation(TNF, IFITM1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "IFITM1"
+  ],
+  "pmid": "26565900",
+  "source_api": "eidos",
+  "text": "By 24 hr post-stimulation , both IL-1beta and TNF also significantly upregulated IFITM1 gene expression , and all three cytokines significantly increased IFITM3 mRNA levels .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-1574205329754634",
+  "source_hash": "-5915894739584989302",
+  "claim": "Inhibition(baricitinib, cytokine) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "baricitinib",
+   "cytokine"
+  ],
+  "pmid": "32771304",
+  "source_api": "eidos",
+  "text": "Baricitinib , fedratinib and ruxolitinib that are known to inhibit JAK-STAT signaling pathway might reduce the levels of cytokines [ 3 ] , [ 16 ] .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-18254204746331380",
+  "source_hash": "-5605557925265268438",
+  "claim": "Inhibition(Vasectomy, Leukocytes) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Vasectomy",
+   "Leukocytes"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "Because vasectomy dramatically reduces leukocyte numbers in the ejaculate , the epididymis and proximal vas deferens appear to be a major source of these cells , at least under normal conditions , but the accessory glands ( seminal vesicles and prostate ) are also implicated as a source of the seminal neutrophils.364 ., 365 ., 366 .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-18254204746331380",
+  "source_hash": "-8512755999225717471",
+  "claim": "Inhibition(Vasectomy, Leukocytes) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Vasectomy",
+   "Leukocytes"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "[ 358 ] [ 359 ] [ 360 ] [ 361 ] [ 362 ] [ 363 ] [ 364 ] Because vasectomy dramatically reduces leukocyte numbers in the ejaculate , the epididymis and proximal vas deferens appear to be a major source of these cells , at least under normal conditions , but the accessory glands ( seminal vesicles and prostate ) are also implicated as a source of the seminal neutrophils .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-13163647216385940",
+  "source_hash": "685664434524764878",
+  "claim": "Activation(pioglitazone, IL10) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "pioglitazone",
+   "IL10"
+  ],
+  "pmid": "32344313",
+  "source_api": "reach",
+  "text": "It has also been reported that pioglitazone inhibits the secretion of pro inflammatory cytokines (e.g. IL-1b, IL-6, and IL-8) and can increase the anti-inflammatory ones (e.g. IL-4 and IL-10) in astrocytes stimulated with lipopolysaccharide XREF_BIBR.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "20028407692853562",
+  "source_hash": "99716023960788853",
+  "claim": "DecreaseAmount(AMPK, NFE2L2)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "AMPK",
+   "NFE2L2"
+  ],
+  "pmid": "32625169",
+  "source_api": "reach",
+  "text": "Therefore, it can be considered that AMPK indirectly reduces the level of Nrf2 in the nucleus by inhibiting the activity of GSK3\u03b2.",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-11159115707625247",
+  "source_hash": "6655839007510791829",
+  "claim": "Activation(ADAM17, ACE2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "ADAM17",
+   "ACE2"
+  ],
+  "pmid": "28512108",
+  "source_api": "reach",
+  "text": "To further clarify the mechanisms involved in ADAM17 mediated ACE2 shedding, we took advantage of the DOCA-salt hypertension model, which was reported to have a strong neurogenic component and typical features including salt-sensitivity, low plasma renin levels and an overactive brain RAS.",
+  "tags": [
+   "polarity",
+   "act_vs_amt"
+  ],
+  "label": "incorrect",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-11159115707625247",
+  "source_hash": "6283726794584558512",
+  "claim": "Activation(ADAM17, ACE2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "ADAM17",
+   "ACE2"
+  ],
+  "pmid": "24014829",
+  "source_api": "reach",
+  "text": "ADAM17 was previously reported to promote ACE2 shedding in vitro.",
+  "tags": [
+   "polarity",
+   "act_vs_amt"
+  ],
+  "label": "incorrect",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "19317770024456228",
+  "source_hash": "4056660825007104491",
+  "claim": "Inhibition(S, ACE2) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "S",
+   "ACE2"
+  ],
+  "pmid": "32303424",
+  "source_api": "reach",
+  "text": "If ACE2 is downregulated by SARS-CoV-2 S protein binding to ACE2, this may explain why cardiac impairment is observed to be a significant characteristic of patients who die from COVID-19 [XREF_BIBR].",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "5609203557180661",
+  "source_hash": "-7281660177572507763",
+  "claim": "Activation(IFNB1, Mucins) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNB1",
+   "Mucins"
+  ],
+  "pmid": "33159154",
+  "source_api": "eidos",
+  "text": "Both IFN-beta and IFN-gamma upregulate the expression of mucins .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-9572425699064731",
+  "source_hash": "8815734860447379471",
+  "claim": "Inhibition(pioglitazone, TNF) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "pioglitazone",
+   "TNF"
+  ],
+  "pmid": "32344313",
+  "source_api": "reach",
+  "text": "Specifically, pioglitazone (30-45 mg/day for three months) can significantly reduce IL-6 and TNFalpha in insulin resistant individuals without manifest hyperglycaemia matched for age, gender and adiposity XREF_BIBR.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-13988275073979998",
+  "source_hash": "-1886816201887301934",
+  "claim": "Activation(ritonavir, lopinavir) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "ritonavir",
+   "lopinavir"
+  ],
+  "pmid": "32334062",
+  "source_api": "reach",
+  "text": "Concomitant use of ritonavir could increase the plasma half-life of lopinavir through cytochrome P450 inhibition in the liver.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-4772403290133036",
+  "source_hash": "3481879067959722015",
+  "claim": "Activation(BMP, ACE2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "BMP",
+   "ACE2"
+  ],
+  "pmid": "32358202",
+  "source_api": "reach",
+  "text": "BMP treatment induced 6.5-fold up-regulation of ACE2 mRNA compared to DIF treatment alone.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-20632959300166966",
+  "source_hash": "-5506308727832979803",
+  "claim": "Activation(Honey, AKT1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Honey",
+   "AKT1"
+  ],
+  "pmid": "33363261",
+  "source_api": "eidos",
+  "text": "Honey and quercetin can raise the level of expression of protein kinase B ( PKB ) which is also called by Akt while reducing phosphorylation of insulin receptor substrate 1 ( IRS-1 ) at serine , NF-kappaB , and MAPK [ 70 ] .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "4285410883352280",
+  "source_hash": "548789321613965444",
+  "claim": "IncreaseAmount(CFTR, NFE2L2)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "CFTR",
+   "NFE2L2"
+  ],
+  "pmid": null,
+  "source_api": "reach",
+  "text": "The Nrf2\u2013CBP interaction can be regulated by a Cl\u2212/HCO3\u2212 channel protein cystic fibrosis transmembrane conductance regulator (CFTR), which also interacts with Nrf2 and promotes Nrf2-dependent transcription in human bronchial epithelial cells [49].",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "30610945735059282",
+  "source_hash": "3830530171936289130",
+  "claim": "Activation(ACE2, Acute Lung Injury) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "ACE2",
+   "Acute Lung Injury"
+  ],
+  "pmid": "34671273",
+  "source_api": "eidos",
+  "text": "It has been hypothesized that ACE2 causes acute lung injury by triggering autophagy through the AMPK / mTOR pathway ( Zhang et al ., 2019 ) .",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-20562579955466788",
+  "source_hash": "-4779033738618605099",
+  "claim": "Activation(lipopolysaccharide, TNF) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "lipopolysaccharide",
+   "TNF"
+  ],
+  "pmid": "23190501",
+  "source_api": "reach",
+  "text": "Subsequently, we examined the effects of CWE on LPS stimulated TNF-alpha secretion.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-12234787395052506",
+  "source_hash": "5782663346765732294",
+  "claim": "Activation(minocycline, NFE2L2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "minocycline",
+   "NFE2L2"
+  ],
+  "pmid": "32606823",
+  "source_api": "reach",
+  "text": "XREF_BIBR Although a study revealed that minocycline upregulated Nrf2 in retrovirus infected astrocytes, XREF_BIBR another study showed that doxycycline inhibits malondialdehyde-acetaldehyde-induced activation of Nrf2 in HEK 293 Nrf2 and ARE cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-12234787395052506",
+  "source_hash": "-1582121236538775135",
+  "claim": "Activation(minocycline, NFE2L2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "minocycline",
+   "NFE2L2"
+  ],
+  "pmid": "32606823",
+  "source_api": "reach",
+  "text": "39 Although a study revealed that minocycline upregulated Nrf2 in retrovirus infected astrocytes, 40 another study showed that doxycycline inhibits malondialdehyde-acetaldehyde-induced activation of Nrf2 in HEK 293 Nrf2/ARE cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-12234787395052506",
+  "source_hash": "-2479684372504229937",
+  "claim": "Activation(minocycline, NFE2L2) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "minocycline",
+   "NFE2L2"
+  ],
+  "pmid": "32606823",
+  "source_api": "reach",
+  "text": "Another group of antibiotics, including tetracycline, minocycline, and doxycycline, is a well-known class of antibiotics with anti-inflammatory features and was proposed as a potential repurposing candidate for the management of COVID-19 diseases.39 Although a study revealed that minocycline upregulated Nrf2 in retrovirus infected astrocytes,40 another study showed that doxycycline inhibits malondialdehyde-acetaldehyde-induced activation of Nrf2 in HEK 293 Nrf2/ARE cells.41 Therefore, the impact of different drugs of the tetracycline group on the Nrf2 pathway remains to be further clarified.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "22577928902811311",
+  "source_hash": "6850642393614764385",
+  "claim": "Activation(DLK1, macrophage activation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "DLK1",
+   "macrophage activation"
+  ],
+  "pmid": "34594428",
+  "source_api": "reach",
+  "text": "A study showed that PG2 increased the M1/M2 macrophage polarization ratio of H441 and H1299 cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "-31795609090024393",
+  "source_hash": "-53889107092795439",
+  "claim": "Activation(RELA, CXCL10) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "RELA",
+   "CXCL10"
+  ],
+  "pmid": "24701034",
+  "source_api": "reach",
+  "text": "The knockdown of p65 or IRF7 in HTNV infected HUVECs impaired the inductions of CXCL10 (XREF_FIG).",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "2311156345377429",
+  "source_hash": "-5722442908858083268",
+  "claim": "Activation(IL6, IL10) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IL6",
+   "IL10"
+  ],
+  "pmid": "33312899",
+  "source_api": "reach",
+  "text": "In the later phase of inflammation, IL-6 promotes IL-10 production, which has anti-inflammatory and organ protective effects [53].",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19",
+  "stmt_hash": "2311156345377429",
+  "source_hash": "-292950279909536512",
+  "claim": "Activation(IL6, IL10) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IL6",
+   "IL10"
+  ],
+  "pmid": "27235350",
+  "source_api": "reach",
+  "text": "Contributing factors may include the local presence of cytokines that stimulate IL-10 production such as IL-6 and TGF-beta.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "covid19_map",
+  "stmt_hash": "16490886110636104",
+  "source_hash": "-7506046590476954484",
+  "claim": "Inhibition(losartan, AGTR1) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "losartan",
+   "AGTR1"
+  ],
+  "pmid": "15100367",
+  "source_api": "reach",
+  "text": "The effect of the AS-ODN transfection was assessed 3 d later and compared with transfection with control ODN (n = 6), systemically administered pharmacologic AT1 antagonist losartan (n = 5) as well as untreated Thy-1 animals (n = 5).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "food_insecurity",
+  "stmt_hash": "-31159821141585634",
+  "source_hash": "6929039992121313069",
+  "claim": "Influence(?, ?)",
+  "type": "Influence",
+  "agents": [
+   "?",
+   "?"
+  ],
+  "pmid": null,
+  "source_api": "eidos",
+  "text": "Current results also proved that growth of  C. vulgaris  was not affected by spent media recycling even without any sterilization or filtration steps , which can further reduce the cost involved in downstream processing apart from that associated with managing large water footprint during microalgae harvesting .",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "1500506102161207211",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "24367230",
+  "source_api": "reach",
+  "text": "Lapatinib (Tykerb (R)) is another inhibitor of EGFR that also blocks the human epidermal growth factor receptor 2 pathways.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-5359917460060384355",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "25660155",
+  "source_api": "reach",
+  "text": "Lapatinib inhibits the intracellular tyrosine kinase domain of the epidermal growth factor receptor (EGFR) and HER2.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-7399426173313651574",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "24810047",
+  "source_api": "reach",
+  "text": "Lapatinib may also block ErbB1 activation by PEPD.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-1187243570028899963",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "25065528",
+  "source_api": "reach",
+  "text": "Lapatinib potently inhibits the kinase activity of both HER1 and HER2, thus terminating mitogenic signaling in vitro and in vivo [XREF_BIBR].",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-2103768320476180297",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "19737952",
+  "source_api": "reach",
+  "text": "Lapatinib is an inhibitor of EGFR and HER2 and NEU both implicated in hepatocarcinogenesis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-4380828754362916376",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "25909217",
+  "source_api": "reach",
+  "text": "Lapatinib, a tyrosine kinase inhibitor, elicits dual blockade of EGFR and HER-2 and neu [XREF_BIBR].",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "672862185653872890",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "18644997",
+  "source_api": "reach",
+  "text": "Lapatinib is a dual inhibitor of EGFR and HER2 tyrosine kinase catalytic activity and induces human breast tumor growth arrest and cell death in vitro and in vivo.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-8931717830931272234",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "19529774",
+  "source_api": "reach",
+  "text": "Lapatinib effectively inactivated phosphorylated-EGFR and -HER2 at the same doses as used in XREF_FIG (XREF_FIG).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-6802398982779580995",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "20103665",
+  "source_api": "reach",
+  "text": "Lapatinib blocks EGFR and HER2 activation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "4123201119593115797",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "33176309",
+  "source_api": "reach",
+  "text": "Lapatinib simultaneously inhibits EGFR and HER2, leading to apoptosis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "362650101519288970",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "29156708",
+  "source_api": "reach",
+  "text": "Lapatinib (Tykerb), a small molecule tyrosine kinase inhibitor which targets both epidermal growth factor receptor (EGFR) and HER2, is effective in the treatment of some trastuzumab resistant HER2 positive breast cancers in vitro and in vivo [XREF_BIBR - XREF_BIBR].",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-8897471179770503077",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "23348930",
+  "source_api": "reach",
+  "text": "Lapatinib, an oral reversible tyrosine kinase inhibitor that blocks both ErbB1 and ErbB2, crossed the blood-brain barrier, and combined with capecitabine resulted in partial and complete responses of BM from HER-2 positive breast cancers [XREF_BIBR].",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-8781334722022735464",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "21829197",
+  "source_api": "reach",
+  "text": "Lapatinib is a dual inhibitor of epidermal growth factor receptor (EGFR) and human EGFR-2 (HER-2) tyrosine kinases.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-3152289940634827080",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "19744307",
+  "source_api": "reach",
+  "text": "Lapatinib is a dual inhibitor of EGFR and HER2 and is approved in combination with capecitabine for second-line or later-line treatment (after anthracyclines and taxanes) of patients with HER2 positive disease who have received prior trastuzumab therapy.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-6390524541026335517",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "25070783",
+  "source_api": "reach",
+  "text": "Lapatinib (Tykerb), a small-molecule tyrosine kinase inhibitor that targets both HER2 and EGFR, has recently been approved for the treatment of HER2 amplified metastatic breast cancer [XREF_BIBR].",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-9075093948053720016",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "24036211",
+  "source_api": "reach",
+  "text": "Lapatinib inhibits EGFR, HER2 and HER4 by binding to the ATP binding pocket of these kinases, thereby inhibiting catalytic activity.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "28715851778559714",
+  "source_hash": "-2803824427745234668",
+  "claim": "Inhibition(lapatinib, EGFR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "lapatinib",
+   "EGFR"
+  ],
+  "pmid": "27490093",
+  "source_api": "reach",
+  "text": "Lapatinib blocks EGFR, which is a target of Lapatinib.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "3319649264505142",
+  "source_hash": "4858588220384494260",
+  "claim": "Complex(gefitinib, EGFR)",
+  "type": "Complex",
+  "agents": [
+   "gefitinib",
+   "EGFR"
+  ],
+  "pmid": "26476847",
+  "source_api": "reach",
+  "text": "[XREF_BIBR, XREF_BIBR] Moreover, Gefitinib can bind to the wild type and mutated EGFR both with high affinities.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "3319649264505142",
+  "source_hash": "5478585035401434082",
+  "claim": "Complex(gefitinib, EGFR)",
+  "type": "Complex",
+  "agents": [
+   "gefitinib",
+   "EGFR"
+  ],
+  "pmid": "31897229",
+  "source_api": "reach",
+  "text": "Immunofluorescence was used to detect gefitinib binding to EGFR.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "luad",
+  "stmt_hash": "3319649264505142",
+  "source_hash": "-4453917641232956903",
+  "claim": "Complex(gefitinib, EGFR)",
+  "type": "Complex",
+  "agents": [
+   "gefitinib",
+   "EGFR"
+  ],
+  "pmid": "30990107",
+  "source_api": "reach",
+  "text": "This observation was further supported by in silico molecular modeling analyses which demonstrated in cis compound mutations do not alter the ATP binding pocket of EGFR, thus having no effect on the interaction between gefitinib and EGFR.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "ms",
+  "stmt_hash": "35814183464136602",
+  "source_hash": "1209020377604965673",
+  "claim": "Activation(AKT, NFkappaB) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "AKT",
+   "NFkappaB"
+  ],
+  "pmid": "29760711",
+  "source_api": "reach",
+  "text": "TNFR2, and not TNFR1, induces persistent PI3K PKB and Akt mediated NF-kappaB activation leading to neuroprotection, which is enhanced by N-methyl-d-aspartate receptor co-stimulation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "ms",
+  "stmt_hash": "25926793794246878",
+  "source_hash": "8312338653724719282",
+  "claim": "Phosphorylation(APP, DPYSL2)",
+  "type": "Phosphorylation",
+  "agents": [
+   "APP",
+   "DPYSL2"
+  ],
+  "pmid": "30915713",
+  "source_api": "reach",
+  "text": "Abeta accumulation increases CRMP2 phosphorylation by Cdk5 at S522 [XREF_BIBR - XREF_BIBR, XREF_BIBR, XREF_BIBR], removing the pool of CRMP2 from the microtubule network, thereby dysregulating many basic neuronal processes.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "ms",
+  "stmt_hash": "-3369492957696618",
+  "source_hash": "4878748709316365442",
+  "claim": "Inhibition(SYVN1, CDKN1B) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "SYVN1",
+   "CDKN1B"
+  ],
+  "pmid": "27417417",
+  "source_api": "reach",
+  "text": "Therefore, our study identifies Hrd1 as an E3 ligase of p27 kip1 and establishes that Hrd1 mediated p27 kip1 degradation plays an important role in T-cell immunity.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "ms",
+  "stmt_hash": "-13091869956296267",
+  "source_hash": "7648355819288807967",
+  "claim": "Inhibition(FMR1, MMP9) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "FMR1",
+   "MMP9"
+  ],
+  "pmid": "26283917",
+  "source_api": "reach",
+  "text": "The loss of translational suppression of MMP-9 by FMRP may be driving some of the deficits associated with FXS, such as abnormal dendritic spine development and synaptic plasticity.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "35048627522920076",
+  "source_hash": "-3801996680168227505",
+  "claim": "Activation(NF2, apoptotic process) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NF2",
+   "apoptotic process"
+  ],
+  "pmid": "18632626",
+  "source_api": "reach",
+  "text": "We further show that merlin reexpression inhibits glioma cell proliferation and promotes apoptosis in vivo.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "35048627522920076",
+  "source_hash": "-1515681615843336707",
+  "claim": "Activation(NF2, apoptotic process) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NF2",
+   "apoptotic process"
+  ],
+  "pmid": "11773000",
+  "source_api": "reach",
+  "text": "Transduction of wild-type merlin into human schwannoma cells decreases schwannoma cell growth and induces apoptosis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "35048627522920076",
+  "source_hash": "446265659973357135",
+  "claim": "Activation(NF2, apoptotic process) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NF2",
+   "apoptotic process"
+  ],
+  "pmid": "22750751",
+  "source_api": "reach",
+  "text": "There are three main mechanisms by which Merlin acts to inhibit tumor growth : Contact dependent growth inhibition, decreased proliferation, and increased apoptosis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "30902335548899281",
+  "source_hash": "6609061953088271943",
+  "claim": "Ubiquitination(MDM2, DLG4)",
+  "type": "Ubiquitination",
+  "agents": [
+   "MDM2",
+   "DLG4"
+  ],
+  "pmid": "33414453",
+  "source_api": "reach",
+  "text": "Since Mdm2 ubiquitinates PSD95 during activity dependent synapse elimination XREF_BIBR, XREF_BIBR, PSD95 degradation may be an adaptive response to inhibit seizure activity.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "30902335548899281",
+  "source_hash": "5205855036769276965",
+  "claim": "Ubiquitination(MDM2, DLG4)",
+  "type": "Ubiquitination",
+  "agents": [
+   "MDM2",
+   "DLG4"
+  ],
+  "pmid": "33414453",
+  "source_api": "sparser",
+  "text": "Since Mdm2 ubiquitinates PSD95 during activity-dependent synapse elimination xref , xref , PSD95 degradation may be an adaptive response to inhibit seizure activity.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "24925077976876453",
+  "source_hash": "-3665089831995832523",
+  "claim": "Activation(TNF, NFkappaB) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "NFkappaB"
+  ],
+  "pmid": "12207915",
+  "source_api": "sparser",
+  "text": "The observations described above indicate that merlin inhibits TNF-\u03b1-induced NF-\u03baB activation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "24925077976876453",
+  "source_hash": "3207299482703239241",
+  "claim": "Activation(TNF, NFkappaB) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "NFkappaB"
+  ],
+  "pmid": "12207915",
+  "source_api": "reach",
+  "text": "Next, merlin was further tested to determine if it could inhibit the endogenous NF-kappaB transactivation induced by TNF-alpha, since many of the TNF-alpha effects may be mediated by activating the NF and kappaB complex.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-6026663701606149",
+  "source_hash": "3333933828378329587",
+  "claim": "DecreaseAmount(PRKCA, NF1)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "PRKCA",
+   "NF1"
+  ],
+  "pmid": "19573811",
+  "source_api": "reach",
+  "text": "Finally, expression of a constitutively active form of PKCalpha also decreased neurofibromin protein levels (XREF_FIG).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "29249356668117614",
+  "source_hash": "217928115078711621",
+  "claim": "Activation(EGFR, RAS) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "EGFR",
+   "RAS"
+  ],
+  "pmid": "31551296",
+  "source_api": "sparser",
+  "text": "Integrated computation with experimentation then revealed a nonintuitive, mutant-specific dependency of wild-type RAS activation by EGFR that is determined by the interaction strength between KRAS and the tumor suppressor neurofibromin (NF1).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "29249356668117614",
+  "source_hash": "8338336011310194047",
+  "claim": "Activation(EGFR, RAS) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "EGFR",
+   "RAS"
+  ],
+  "pmid": "12573431",
+  "source_api": "reach",
+  "text": "Activation of EGF-R by the EGF mitogen results in activation of RAS as well as other small signaling proteins.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "29249356668117614",
+  "source_hash": "8752699312423954330",
+  "claim": "Activation(EGFR, RAS) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "EGFR",
+   "RAS"
+  ],
+  "pmid": "9827227",
+  "source_api": "reach",
+  "text": "Our work demonstrates that the mitogenic signals from both the normal PDGF-R and EGFR and the truncated EGFR activate Ras.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "29249356668117614",
+  "source_hash": "-8972590494490713015",
+  "claim": "Activation(EGFR, RAS) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "EGFR",
+   "RAS"
+  ],
+  "pmid": "18952585",
+  "source_api": "reach",
+  "text": "XREF_BIBR Increased EGFR signaling leads to increased RAS and phosphoinositol-3-kinase activity, which culminates in increased mTOR activation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-28662293413226988",
+  "source_hash": "5929849657397221953",
+  "claim": "Inhibition(NF2, PIK3CA) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "NF2",
+   "PIK3CA"
+  ],
+  "pmid": "24393766",
+  "source_api": "reach",
+  "text": "Merlin inhibits PIK3CA and mTOR function along with several other pathways including Src and Fak, Mst1/2 (hippo), Ras/Rac/PAK, ERK1/2, AKT and CRL4-DCAF.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "7582778174635748",
+  "source_hash": "-3245919743865063348",
+  "claim": "Inhibition(navitoclax, BCL2L1) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "navitoclax",
+   "BCL2L1"
+  ],
+  "pmid": "24373973",
+  "source_api": "reach",
+  "text": "To determine if BRD4 inhibition mediated downregulation of Bcl2 expression promotes MPNST apoptosis, we treated MPNST cells with ABT-263, a selective small molecule that inhibits BCL-2 and BCL-X L, which prevents sequestration of pro apoptotic BIM or PUMA.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "10898209578399732",
+  "source_hash": "-3816393693675092127",
+  "claim": "Inhibition(MDM2, TP53) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "MDM2",
+   "TP53"
+  ],
+  "pmid": "14679203",
+  "source_api": "reach",
+  "text": "The c-Abl and PTEN tumor suppressors are known to stabilize p53 by blocking the Mdm2 mediated p53 degradation.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "22765244716433492",
+  "source_hash": "4061155301610173281",
+  "claim": "Phosphorylation(AKT1, NF2)",
+  "type": "Phosphorylation",
+  "agents": [
+   "AKT1",
+   "NF2"
+  ],
+  "pmid": "21750658",
+  "source_api": "reach",
+  "text": "Merlin 1-100, 1-314, and 1-547 are phosphorylated by Akt1, and the S10A substitution abolishes the phosphorylation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-34688939030398376",
+  "source_hash": "851475244055437793",
+  "claim": "Activation(RPS6KB1, cell population proliferation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "RPS6KB1",
+   "cell population proliferation"
+  ],
+  "pmid": "21307646",
+  "source_api": "reach",
+  "text": "To oversee the cap dependent protein translation upon activation, mTOR phosphorylates its two major downstream targets, p70S6K and 4EBP1 to promote cell growth, cell proliferation and cell survival.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "4253015369872175",
+  "source_hash": "5325882349370790",
+  "claim": "Inhibition(AKT, NF2) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "AKT",
+   "NF2"
+  ],
+  "pmid": "21750658",
+  "source_api": "reach",
+  "text": "The results show that Akt induced merlin degradation is not PKA dependent because merlin is also degraded in H89 treated cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "4253015369872175",
+  "source_hash": "1789886477606199257",
+  "claim": "Inhibition(AKT, NF2) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "AKT",
+   "NF2"
+  ],
+  "pmid": "21750658",
+  "source_api": "reach",
+  "text": "Coactivation of Akt and PKA increases merlin degradation.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "4253015369872175",
+  "source_hash": "-5560118574978712701",
+  "claim": "Inhibition(AKT, NF2) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "AKT",
+   "NF2"
+  ],
+  "pmid": "21750658",
+  "source_api": "reach",
+  "text": "Constitutively active Akt degrades WT merlin through the proteasomal pathway.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "34573761777684675",
+  "source_hash": "9016771774481538493",
+  "claim": "Activation(SIRT2, Mesenchymal Stem Cells) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "SIRT2",
+   "Mesenchymal Stem Cells"
+  ],
+  "pmid": "24259290",
+  "source_api": "reach",
+  "text": "Next, we assessed whether SIRT2 inhibition decreased merlin-mutant MSC viability by inducing cell death through necrosis.",
+  "tags": [
+   "hypothesis",
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "24749985237623711",
+  "source_hash": "-3194467341527411616",
+  "claim": "Activation(PKC, NF1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "PKC",
+   "NF1"
+  ],
+  "pmid": "19573811",
+  "source_api": "reach",
+  "text": "NF1 protein destabilization is triggered by the hyperactivation of protein kinase C (PKC) and confers sensitivity to PKC inhibitors.",
+  "tags": [
+   "polarity",
+   "act_vs_amt"
+  ],
+  "label": "incorrect",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-31865821153638955",
+  "source_hash": "-6602270382642563157",
+  "claim": "Inhibition(resveratrol, cell population proliferation) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "resveratrol",
+   "cell population proliferation"
+  ],
+  "pmid": "33216171",
+  "source_api": "reach",
+  "text": "We aimed at verifying whether resveratrol can decrease cell proliferation and change osteogenic differentiation of cells obtained from patients with type 1 neurofibromatosis (NF1).",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-23817358239915902",
+  "source_hash": "221978116281854090",
+  "claim": "Activation(PTPRS, CDH1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "PTPRS",
+   "CDH1"
+  ],
+  "pmid": "33163494",
+  "source_api": "eidos",
+  "text": "PTPRS downregulation increased expression of N-cadherin and alpha smooth muscle action ( alphaSMA ) as well as decreased expression of E-cadherin ( Figure 2E ) .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "3182706985843673",
+  "source_hash": "-8181225148677887156",
+  "claim": "Inhibition(edaravone, IL1B) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "edaravone",
+   "IL1B"
+  ],
+  "pmid": null,
+  "source_api": "reach",
+  "text": "4 Edaravone also decreases the levels of 1) certain cytokines (IL-2, IL-6, IL-1\u03b2, TNF-\u03b1) and chemokines (IL-8, MCP-1, MIP-1a, 2,5); 2) reactive oxygen species and nitric oxide and 3) hepatic AST and ALT, in various animal models.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-33896463172150287",
+  "source_hash": "-4579134520654418024",
+  "claim": "DecreaseAmount(NF1, RAS)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "NF1",
+   "RAS"
+  ],
+  "pmid": "9706718",
+  "source_api": "reach",
+  "text": "Loss of neurofibromin leads to increased levels of activated Ras (bound to GTP), and thus increased downstream mitogenic signaling.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-33896463172150287",
+  "source_hash": "3852956778497726929",
+  "claim": "DecreaseAmount(NF1, RAS)",
+  "type": "DecreaseAmount",
+  "agents": [
+   "NF1",
+   "RAS"
+  ],
+  "pmid": "23145129",
+  "source_api": "reach",
+  "text": "The loss of NF1 was sufficient to elevate levels of active Ras under non stimulated conditions.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-8453350743585838",
+  "source_hash": "-8466945294021235828",
+  "claim": "Inhibition(MDM2, RB1) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "MDM2",
+   "RB1"
+  ],
+  "pmid": "22750751",
+  "source_api": "reach",
+  "text": "Degradation of the p53 and Rb tumor suppressor genes by Mdm2 have been well documented to contribute to tumorigenesis [XREF_BIBR].",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-18916220586140714",
+  "source_hash": "-2833867759313603861",
+  "claim": "Inhibition(STAT3, GSK3B) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "STAT3",
+   "GSK3B"
+  ],
+  "pmid": "26904939",
+  "source_api": "reach",
+  "text": "Stat3 transcriptionally represses Gsk3beta and the SWI and SNF complex subunit Arid1b, thereby activating beta-catenin in SCPs - resulting in neurofibroma initiation and maintenance.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-32132608574903292",
+  "source_hash": "5497973194068869107",
+  "claim": "Activation(Small Fiber Neuropathy, Pain) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Small Fiber Neuropathy",
+   "Pain"
+  ],
+  "pmid": "32443592",
+  "source_api": "eidos",
+  "text": "We aimed to test whether pain in schwannomatosis might be caused by small-fiber neuropathy .",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "10545797798335007",
+  "source_hash": "3838716721304959761",
+  "claim": "Activation(steroid hormone, Neurofibroma) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "steroid hormone",
+   "Neurofibroma"
+  ],
+  "pmid": "32499474",
+  "source_api": "eidos",
+  "text": "[ 5 ] Fishbein et al ., [ 6 ] using immunochemistry and real-time PCR , have shown that E2 , P4 , and androgen receptors are differentially expressed in primary neurofibromas and suggest that these steroid hormones may directly initiate neurofibroma formation or progression .",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-30002557086201992",
+  "source_hash": "-3590552328934170643",
+  "claim": "Activation(GDNF, LIF) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "GDNF",
+   "LIF"
+  ],
+  "pmid": "15572029",
+  "source_api": "reach",
+  "text": "GDNF also induces leukemia inhibitory factor (LIF) via the MEK and ERK pathway, and LIF itself can elicit these differentiative changes via a cell-extrinsic autocrine and paracrine pathway.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "12096544611175209",
+  "source_hash": "-6341049979917252630",
+  "claim": "Activation(MAPK1, AURKA) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "MAPK1",
+   "AURKA"
+  ],
+  "pmid": "22811580",
+  "source_api": "reach",
+  "text": "Gene amplification of the downstream MAPK1 and ERK2 target AURKA resulted in AURKA over-expression in MPNST.",
+  "tags": [
+   "act_vs_amt",
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "17880372921577166",
+  "source_hash": "-8494767681791841765",
+  "claim": "Activation(PEBP1, TP53) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "PEBP1",
+   "TP53"
+  ],
+  "pmid": "25823924",
+  "source_api": "reach",
+  "text": "In fact, RKIP mediated p53 induction is achieved by inhibition of Snail by RKIP-NF2 network and not general event in other kinds of cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "17880372921577166",
+  "source_hash": "7416854508792617818",
+  "claim": "Activation(PEBP1, TP53) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "PEBP1",
+   "TP53"
+  ],
+  "pmid": "25823924",
+  "source_api": "reach",
+  "text": "Ectopic expression of RKIP could be retained in nucleus and block the p53 reduction.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-25287397775670473",
+  "source_hash": "-5835481496137227079",
+  "claim": "Activation(Notch, HES5) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Notch",
+   "HES5"
+  ],
+  "pmid": "28423318",
+  "source_api": "reach",
+  "text": "We identified significant increases in transcripts encoding the Notch targets Hes5, Cntnap2, and Cttnbp2.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-31820150450340768",
+  "source_hash": "-7269230384488107504",
+  "claim": "Activation(HRAS, TGFB1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "HRAS",
+   "TGFB1"
+  ],
+  "pmid": "23703870",
+  "source_api": "sparser",
+  "text": "Loss of Nf1 leads to p21-Ras\u2013dependent TGF-\u03b21 overexpression and activation of the Smad pathway in MSCs, inhibiting osteoblast differentiation.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "31139061004763912",
+  "source_hash": "-8426707818182167165",
+  "claim": "Activation(NF2, TP53) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NF2",
+   "TP53"
+  ],
+  "pmid": "18974932",
+  "source_api": "reach",
+  "text": "In addition, the NF2 protein product was reported to increase p53 stability through downregulating Mdm2 levels in mouse fibroblast [XREF_BIBR].",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-19813139278733186",
+  "source_hash": "-2774451975895815844",
+  "claim": "Activation(SRC, IGFBP1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "SRC",
+   "IGFBP1"
+  ],
+  "pmid": "21892205",
+  "source_api": "reach",
+  "text": "We show that FAK localizes to the nucleus and Src triggers IGFBP-1 production.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "17764247346981702",
+  "source_hash": "-996676850779849503",
+  "claim": "Activation(EGF, MMP9) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "EGF",
+   "MMP9"
+  ],
+  "pmid": "21178801",
+  "source_api": "reach",
+  "text": "EGF treatment moderately induced MMP9, but is unlikely to account for the observed invasion.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "-7348812630749895",
+  "source_hash": "-7440958071256459749",
+  "claim": "Inhibition(PKC, NF1) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "PKC",
+   "NF1"
+  ],
+  "pmid": "19573811",
+  "source_api": "reach",
+  "text": "PKC activation is necessary and sufficient to induce neurofibromin degradation.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "nf",
+  "stmt_hash": "17131318242278983",
+  "source_hash": "6902031343714230598",
+  "claim": "Activation(NF1, EGFR) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NF1",
+   "EGFR"
+  ],
+  "pmid": "29032173",
+  "source_api": "reach",
+  "text": "Both AG-1478 and Poziotinib inhibited EGFR activation in A341 reporter cells, confirming potent biological activity of these two drugs.Because chronic activation of EGFR leads to inhibition of osteogenic differentiation (32-33,36 -40,42) and Nf1 -deficient mBMSCs overexpress both EGFR and its ligand epiregulin, we sought to block EGFR signaling to determine if excessive EGFR signaling contributed to the reduced osteogenic potential of these cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-7284961395517576",
+  "source_hash": "3718708938533564214",
+  "claim": "Activation(RRAS2, ERK) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "RRAS2",
+   "ERK"
+  ],
+  "pmid": "31517733",
+  "source_api": "reach",
+  "text": "RRAS2 as an adverse prognostic factor promoted cell proliferation and migration by activating the MEK and ERK signaling pathway, and may provide new therapeutic value for osteosarcoma.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-20746098931007582",
+  "source_hash": "3266374462177828369",
+  "claim": "IncreaseAmount(TNF, NGF)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "TNF",
+   "NGF"
+  ],
+  "pmid": "30977543",
+  "source_api": "reach",
+  "text": "TNF-alpha and TGF-beta stimulated Ngf mRNA and NGF protein expression in IVD cells.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "8968275431374558",
+  "source_hash": "-3479134192354879560",
+  "claim": "Complex(FOXO1, SMAD3)",
+  "type": "Complex",
+  "agents": [
+   "FOXO1",
+   "SMAD3"
+  ],
+  "pmid": "32170115",
+  "source_api": "sparser",
+  "text": "At the molecular level, Smad3 associates with Foxo1 to propagate TGF-\u03b2-dependent \u03b2-cell apoptosis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-34685024754233714",
+  "source_hash": "-7075895901107004545",
+  "claim": "Complex(FOXM1, SMAD3)",
+  "type": "Complex",
+  "agents": [
+   "FOXM1",
+   "SMAD3"
+  ],
+  "pmid": "31244930",
+  "source_api": "reach",
+  "text": "The N-terminus of FOXM1 has been found to prevent transcriptional activities of FOXM1 and to mediate the interaction between FOXM1 and SMAD3.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "33345384975388862",
+  "source_hash": "3298144418739639977",
+  "claim": "Complex(SP1, SMAD3)",
+  "type": "Complex",
+  "agents": [
+   "SP1",
+   "SMAD3"
+  ],
+  "pmid": "31925912",
+  "source_api": "reach",
+  "text": "In turn, TGF-beta signaling forms a positive feedback loop with PCAT7 via SMAD3 and SP1 complex induced PCAT7 upregulation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "33345384975388862",
+  "source_hash": "-7906040803164871771",
+  "claim": "Complex(SP1, SMAD3)",
+  "type": "Complex",
+  "agents": [
+   "SP1",
+   "SMAD3"
+  ],
+  "pmid": "31925912",
+  "source_api": "reach",
+  "text": "SMAD3 and SP1 complex mediated constitutive active loop between lncRNA PCAT7 and TGF-beta signaling promotes prostate cancer bone metastasis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-13482701242889505",
+  "source_hash": "-8087484581233840424",
+  "claim": "Complex(BDNF, NTRK2)",
+  "type": "Complex",
+  "agents": [
+   "BDNF",
+   "NTRK2"
+  ],
+  "pmid": "33833366",
+  "source_api": "reach",
+  "text": "BDNF binding to TrkB evokes receptor dimerization and initial phosphorylation of tyrosine residues within the autoregulatory loop of the kinase domain (human TrkB Tyr 706/707) followed by autophosphorylation of cytoplasmic conserved tyrosine residues (human TrkB Tyr 515, Tyr 816) 2.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-13482701242889505",
+  "source_hash": "-1786805694302812129",
+  "claim": "Complex(BDNF, NTRK2)",
+  "type": "Complex",
+  "agents": [
+   "BDNF",
+   "NTRK2"
+  ],
+  "pmid": "31885664",
+  "source_api": "sparser",
+  "text": "The interaction of BDNF and TrkB is important for synaptic activity regulation and plasticity [ xref ].",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-13611808865066886",
+  "source_hash": "8602690462269966141",
+  "claim": "IncreaseAmount(SMAD3, ERK)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "SMAD3",
+   "ERK"
+  ],
+  "pmid": "31234714",
+  "source_api": "reach",
+  "text": "Knockout of Smad2 or Smad3 inhibited the expression of p-ERK and p-AKT proteins induced by gremlin.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-8161945214702964",
+  "source_hash": "7539503403743962517",
+  "claim": "Complex(TCF19, TP53)",
+  "type": "Complex",
+  "agents": [
+   "TCF19",
+   "TP53"
+  ],
+  "pmid": "34369624",
+  "source_api": "reach",
+  "text": "Here we report that TCF19 interacts with a non histone, well-known tumor suppressor protein 53 (p53) and co-regulates a wide array of metabolic genes.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "15366584674611846",
+  "source_hash": "6393836850451812985",
+  "claim": "Inhibition(SMAD3, SMAD2) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "SMAD3",
+   "SMAD2"
+  ],
+  "pmid": "31071302",
+  "source_api": "reach",
+  "text": "In this study, we investigated that although Smad2 and Smad3 are structurally similar with 89% amino acid sequence similarity in bovine, Smad3 significantly decreased Smad2 mRNA and protein expression during bovine myoblast differentiation, which is not by binding on its promoter.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "21510737931805366",
+  "source_hash": "7239174269503844610",
+  "claim": "Inhibition(KRAS, TP53) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "KRAS",
+   "TP53"
+  ],
+  "pmid": "32001619",
+  "source_api": "reach",
+  "text": "In conclusion, our findings uncover an important role for the NRF2 regulated antioxidant system in KRAS mediated P53 suppression.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "paad",
+  "stmt_hash": "-31679005901219607",
+  "source_hash": "6286913922229890004",
+  "claim": "Activation(TNF, NGF) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "NGF"
+  ],
+  "pmid": "31520851",
+  "source_api": "reach",
+  "text": "The production of these cytokines and NGF increased in cells treated with TNFalpha compared to untreated cells.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "painmachine",
+  "stmt_hash": "18575743298977958",
+  "source_hash": "-1631737440678156521",
+  "claim": "Phosphorylation(CDK5, RHOA) residue=S position=26",
+  "type": "Phosphorylation",
+  "agents": [
+   "CDK5",
+   "RHOA"
+  ],
+  "pmid": "28502042",
+  "source_api": "reach",
+  "text": "Cdk5-mediated phosphorylation of Mst3 at Ser79 causes Mst3 to phosphorylate RhoA at Ser26, inhibiting its activity (Table 1, Fig. 2).",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "painmachine",
+  "stmt_hash": "-34783668109455440",
+  "source_hash": "-3560975578315128537",
+  "claim": "Phosphorylation(STAT3, STAT1) residue=Y",
+  "type": "Phosphorylation",
+  "agents": [
+   "STAT3",
+   "STAT1"
+  ],
+  "pmid": "23146666",
+  "source_api": "reach",
+  "text": "Serine-phosphorylation of STAT3 and Tyrosine-phosphorylation of STAT1 were not detectable in cells from ipsi- or contralateral nodes (Figure\n7B).",
+  "tags": [
+   "negative_result"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "painmachine",
+  "stmt_hash": "-21519477521650442",
+  "source_hash": "3424818207757490466",
+  "claim": "Complex(CRP, Fibromyalgia)",
+  "type": "Complex",
+  "agents": [
+   "CRP",
+   "Fibromyalgia"
+  ],
+  "pmid": "28687081",
+  "source_api": "sparser",
+  "text": "As indicated above, the inclusion of BMI in our model substantially attenuated the association of FMS to CRP, suggesting BMI may have largely explained the elevated CRP levels in FMS; this was second to the inclusion of comorbidities.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "painmachine",
+  "stmt_hash": "-4218200775617423",
+  "source_hash": "-6081450627358012785",
+  "claim": "Complex(RAS, MAPK3)",
+  "type": "Complex",
+  "agents": [
+   "RAS",
+   "MAPK3"
+  ],
+  "pmid": "24558636",
+  "source_api": "reach",
+  "text": "This protein complex activates Ras to its GTP-bound form, and the kinase cascade consisting of c-Raf, MEK1 or MEK2, and Erk1 or Erk2.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "painmachine",
+  "stmt_hash": "10212799653641845",
+  "source_hash": "3317867519989939938",
+  "claim": "Inhibition(Mice, Arthritis) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "Mice",
+   "Arthritis"
+  ],
+  "pmid": "25048575",
+  "source_api": "reach",
+  "text": "Discrepancies have been observed when comparing preclinical results obtained in knockout animals and clinical trial outcomes; for example, interferon-\u03b3 deficiency in mice was shown to induce arthritis, but clinical trials with interferon-\u03b3 resulted in only slight improvement in patients with RA (50).",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "prad",
+  "stmt_hash": "35507241013310530",
+  "source_hash": "5002044328103185572",
+  "claim": "Inhibition(LIMK2, NKX3-1) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "LIMK2",
+   "NKX3-1"
+  ],
+  "pmid": "34066036",
+  "source_api": "reach",
+  "text": "LIMK2 also downregulates NKX3.1 mRNA levels.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "prad",
+  "stmt_hash": "33378763998290126",
+  "source_hash": "3022117732592948104",
+  "claim": "Complex(quercetin, PIK3R1)",
+  "type": "Complex",
+  "agents": [
+   "quercetin",
+   "PIK3R1"
+  ],
+  "pmid": "34528858",
+  "source_api": "reach",
+  "text": "Being labeled with biotin and incubated with the total protein extracted from kidney tissues, Quercetin could bind to PIK3R1.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "prad",
+  "stmt_hash": "-27395297989854523",
+  "source_hash": "-4814577266946806710",
+  "claim": "Activation(PTEN, IRF3) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "PTEN",
+   "IRF3"
+  ],
+  "pmid": "32394474",
+  "source_api": "reach",
+  "text": "PTEN expression directly increases activated IRF-3 nuclear import and subsequent interferon (IFN) synthesis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-10467067235955413",
+  "source_hash": "7804251316738440267",
+  "claim": "Dephosphorylation(DUSP6, DUSP1)",
+  "type": "Dephosphorylation",
+  "agents": [
+   "DUSP6",
+   "DUSP1"
+  ],
+  "pmid": "19897477",
+  "source_api": "sparser",
+  "text": "Thus, the increased stability of MKP1 observed here after MKP3 silencing is more likely due to reduced dephosphorylation of MKP1 by MKP3.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "11611155430037953",
+  "source_hash": "-8122019067019236015",
+  "claim": "Complex(STK11, CDK4)",
+  "type": "Complex",
+  "agents": [
+   "STK11",
+   "CDK4"
+  ],
+  "pmid": "28205554",
+  "source_api": "reach",
+  "text": "It is unclear if the differences in concentration required for disruption of the CDK4 and STK11 complex vs CDK4 catalytic inhibition are due to differences in sensitivities of techniques or reflect different biological mechanisms.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "33010366909722151",
+  "source_hash": "5920808102640360681",
+  "claim": "Phosphorylation(STK11, YAP1)",
+  "type": "Phosphorylation",
+  "agents": [
+   "STK11",
+   "YAP1"
+  ],
+  "pmid": "23027127",
+  "source_api": "sparser",
+  "text": "LKB1 induces phosphorylation of Yap, leading to Yap nuclear exclusion and ultimately its degradation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "24936382034801481",
+  "source_hash": "125631565228775715",
+  "claim": "Complex(RHEB, RASGRP1)",
+  "type": "Complex",
+  "agents": [
+   "RHEB",
+   "RASGRP1"
+  ],
+  "pmid": "32426479",
+  "source_api": "reach",
+  "text": "Therefore, we conclude that the RasGRP1 binds immediately and strongly to the Rheb and does not dissociate.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "24936382034801481",
+  "source_hash": "6461128075336882680",
+  "claim": "Complex(RHEB, RASGRP1)",
+  "type": "Complex",
+  "agents": [
+   "RHEB",
+   "RASGRP1"
+  ],
+  "pmid": "32426479",
+  "source_api": "reach",
+  "text": "Thus, we showed that RasGRP1 could directly interact with Rheb in the striatum and could act as its GEF in vitro.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-25059987289564322",
+  "source_hash": "-5267753746569092602",
+  "claim": "Inhibition(GRB10, INSR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "GRB10",
+   "INSR"
+  ],
+  "pmid": "20980250",
+  "source_api": "reach",
+  "text": "In addition to inhibiting insulin receptor and IGF1R kinase activity by directly binding to the receptors, GRB10 can also negatively regulate insulin and IGF1 signaling by mediating insulin receptor and IGF1R degradation through ubiquitination.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-25059987289564322",
+  "source_hash": "7670508491727097032",
+  "claim": "Inhibition(GRB10, INSR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "GRB10",
+   "INSR"
+  ],
+  "pmid": "21659604",
+  "source_api": "signor",
+  "text": "Grb10 negatively regulates growth factor signaling. It binds the insulin and insulin-like growth factor 1 (igf-1) receptors;mice without grb10 are larger and exhibit enhanced insulin sensitivity.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-25059987289564322",
+  "source_hash": "-1575695097240552747",
+  "claim": "Inhibition(GRB10, INSR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "GRB10",
+   "INSR"
+  ],
+  "pmid": "19166614",
+  "source_api": "reach",
+  "text": "Ramos et al. [XREF_BIBR] elucidated the mechanism by which the SH2 and binding phosphorylated substrate (BPS) domains of Grb10 might induce proteasomal degradation of the IR and subsequent inhibition of its downstream signaling pathways.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-25059987289564322",
+  "source_hash": "3638895804944828824",
+  "claim": "Inhibition(GRB10, INSR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "GRB10",
+   "INSR"
+  ],
+  "pmid": "27806297",
+  "source_api": "reach",
+  "text": "Since Grb10 has been shown to inhibit IR signaling in adipocytes via binding and inhibition of the catalytic domains of IR, we postulated that Grb10 might mediate a similar inhibitory action on the c-kit receptor in HSCs, since c-kit activation induces Akt and mTORC1 signaling in HSCs.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-30332175622180044",
+  "source_hash": "4514588311025099290",
+  "claim": "Complex(ARL4D, PAK2)",
+  "type": "Complex",
+  "agents": [
+   "ARL4D",
+   "PAK2"
+  ],
+  "pmid": "31932503",
+  "source_api": "reach",
+  "text": "We first observed that Arl4A and its isoform Arl4D interact with Pak1 and Pak2 and showed that Arl4A recruits Pak1 and Pak2 to the plasma membrane.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-9496965902108824",
+  "source_hash": "-1842090080788682164",
+  "claim": "Phosphorylation(CDK2, MAP3K11) residue=S position=770",
+  "type": "Phosphorylation",
+  "agents": [
+   "CDK2",
+   "MAP3K11"
+  ],
+  "pmid": "35843311",
+  "source_api": "sparser",
+  "text": "Using in vitro kinase assays and phospho-mutants, we determined that CDK1 phosphorylates MLK3 on Ser548 and decreases MLK3 activity during mitosis, while CDK2 phosphorylates MLK3 on Ser770 and increases MLK3 activity during G1/S and G2.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "12156263077229953",
+  "source_hash": "-5187760213289859731",
+  "claim": "Complex(PDPK1, PTEN)",
+  "type": "Complex",
+  "agents": [
+   "PDPK1",
+   "PTEN"
+  ],
+  "pmid": "19464003",
+  "source_api": "sparser",
+  "text": "It is of interest that our results showed an interaction between PTEN and PDK1 and between pAkt and pGSK3\u03b2 that was highly significant in the leiomyoma compared with the myometrium cells, as well as between pAkt and pGSK3\u03b1 in the paired leiomyoma and myometrial cells.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "27705423087929223",
+  "source_hash": "934200590658798052",
+  "claim": "Complex(PIK3R2, AXL)",
+  "type": "Complex",
+  "agents": [
+   "PIK3R2",
+   "AXL"
+  ],
+  "pmid": "32385243",
+  "source_api": "reach",
+  "text": "Last, the protein interaction between p85beta and AXL remained essentially unchanged in Gas6 stimulated cells, as revealed by an in situ proximity ligation assay (PLA).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-12792846712964267",
+  "source_hash": "4317314726913756330",
+  "claim": "Dephosphorylation(PTPN11, FGFR2)",
+  "type": "Dephosphorylation",
+  "agents": [
+   "PTPN11",
+   "FGFR2"
+  ],
+  "pmid": "23420874",
+  "source_api": "reach",
+  "text": "In forming this heterotetrameric complex Grb2 inhibits both the dephosphorylation of FGFR2 by Shp2 and the phosphorylation of Shp2 by FGFR2 (XREF_FIG, respectively).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-9232023664886269",
+  "source_hash": "7704863941192674178",
+  "claim": "Phosphorylation(TBK1, TNIP1)",
+  "type": "Phosphorylation",
+  "agents": [
+   "TBK1",
+   "TNIP1"
+  ],
+  "pmid": "36574265",
+  "source_api": "sparser",
+  "text": "Under inflammatory conditions, here TLR3-activation by poly(I:C) treatment, the inflammation repressor TNIP1 (TNFAIP3 interacting protein 1) is phosphorylated by Tank-binding kinase 1 (TBK1) activating an LIR motif that leads to the selective autophagy-dependent degradation of TNIP1, supporting the expression of pro-inflammatory genes and proteins.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-33966025649296079",
+  "source_hash": "3355149506539146963",
+  "claim": "Complex(MAP2K2, MAPK3)",
+  "type": "Complex",
+  "agents": [
+   "MAP2K2",
+   "MAPK3"
+  ],
+  "pmid": "22500798",
+  "source_api": "reach",
+  "text": "Analysis of the ERK pathway in cells treated with AZD6244 showed a time dependent rescue of BRAF and RAF, MEK2, ERK1 and RSK1 binding to MIBs.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "4652237798834164",
+  "source_hash": "-8680556803783860060",
+  "claim": "Complex(RPS6KB1, EIF4EBP1)",
+  "type": "Complex",
+  "agents": [
+   "RPS6KB1",
+   "EIF4EBP1"
+  ],
+  "pmid": "20577146",
+  "source_api": "reach",
+  "text": "We interpret the increased complex formation in raptor immunoprecipitates, in conjunction with the reduced phosphorylation of 4E-BP1 and S6K1 in total tissue homogenates, to indicate there is no sepsis induced defect in the 4E-BP1 or S6K1 binding to raptor per se, but that their subsequent phosphorylation and release from mTORC1 are impaired.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-6381489667804774",
+  "source_hash": "5437534789206011226",
+  "claim": "Complex(CCND1, CDK4, RB1, RB1)",
+  "type": "Complex",
+  "agents": [
+   "CCND1",
+   "CDK4",
+   "RB1",
+   "RB1"
+  ],
+  "pmid": "19828018",
+  "source_api": "sparser",
+  "text": "A less common primary pathway which stimulates cell proliferation, without MAPK activation, seems to be the reduction of RB (retinoblastoma protein family) activity by CyclinD1 or CDK4 amplification or RB mutation (impaired RB activity through increased CDK4/cyclin D1 could substitute for the MAPK activation and initiate clonal expansion) [ xref , xref ].",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-24354880315417878",
+  "source_hash": "4134712031549585205",
+  "claim": "Phosphorylation(MAPK3, MAPK1)",
+  "type": "Phosphorylation",
+  "agents": [
+   "MAPK3",
+   "MAPK1"
+  ],
+  "pmid": "29379775",
+  "source_api": "reach",
+  "text": "Lack of Erk1 could thus, induce higher levels of Erk2 phosphorylation.",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-2151737504200761",
+  "source_hash": "-5140571245428373512",
+  "claim": "Complex(NOX1, Reactive Oxygen Species)",
+  "type": "Complex",
+  "agents": [
+   "NOX1",
+   "Reactive Oxygen Species"
+  ],
+  "pmid": "23210435",
+  "source_api": "sparser",
+  "text": "Intracellular ROS and NOX activity were measured by assay kit.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-17835815724218881",
+  "source_hash": "839826091631674229",
+  "claim": "Phosphorylation(BRAF, PAK1)",
+  "type": "Phosphorylation",
+  "agents": [
+   "BRAF",
+   "PAK1"
+  ],
+  "pmid": "25228413",
+  "source_api": "reach",
+  "text": "In these experiments, PAK1 was not phosphorylated by BRAF (data not shown), however not all PAK isoforms were evaluated and other members of the potential BRAF and PAK complex may be needed to facilitate such the event.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-20276495469272276",
+  "source_hash": "-384776921725352730",
+  "claim": "Complex(RPS6KB2, NELFB)",
+  "type": "Complex",
+  "agents": [
+   "RPS6KB2",
+   "NELFB"
+  ],
+  "pmid": "34705606",
+  "source_api": "reach",
+  "text": "NSUN6, an RNA methyltransferase of 5-mC controls glioblastoma response to temozolomide (TMZ) via NELFB and RPS6KB2 interaction.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-27545904125327663",
+  "source_hash": "-277281284023674204",
+  "claim": "Complex(TP73, TP73)",
+  "type": "Complex",
+  "agents": [
+   "TP73",
+   "TP73"
+  ],
+  "pmid": "25473298",
+  "source_api": "sparser",
+  "text": "Furthermore, the p73 gene produces various isoforms, and recent reports indicate that the balance between its two main isoforms, an NH 2 -terminal truncated form of p73 (\u0394Np73) and full-length wild-type TA isoform of p73 (TAp73\u03b1), may be influential in clinical outcomes. xref , xref While no correlation was found in the present study between wild-type p73 expression and survival, this could be due to the lack of isoform analyses in the study.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-5897280675582021",
+  "source_hash": "-8381190683030855905",
+  "claim": "Complex(YAP1, RAC1)",
+  "type": "Complex",
+  "agents": [
+   "YAP1",
+   "RAC1"
+  ],
+  "pmid": "34026448",
+  "source_api": "sparser",
+  "text": "Moreover, we confirm the functional role of RAC1\u2013YAP signaling in tissue spreading via an in vivo wound healing experiment on mouse skin.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "22732720271761412",
+  "source_hash": "8471830136017657715",
+  "claim": "IncreaseAmount(NFE2L2, KRAS)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "NFE2L2",
+   "KRAS"
+  ],
+  "pmid": "25339352",
+  "source_api": "reach",
+  "text": "Mechanistically, KRAS increased NRF2 gene transcription through a TPA response element (TRE) located in the NRF2 promoter.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "34218995566497706",
+  "source_hash": "-3027538338666734006",
+  "claim": "Inhibition(E2F3, DNA repair) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "E2F3",
+   "DNA repair"
+  ],
+  "pmid": "37499929",
+  "source_api": "eidos",
+  "text": "Functional studies further showed that E2F3 promotes S-phage entry , DNA replication , DNA damage repair and stem-like properties .",
+  "tags": [
+   "polarity"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "1879380447748118",
+  "source_hash": "-6449572702235840414",
+  "claim": "Activation(RAF1, RAF1) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "RAF1",
+   "RAF1"
+  ],
+  "pmid": "25605020",
+  "source_api": "reach",
+  "text": "Recently, AKT phosphorylation of MST2 and a feedback phosphorylation of Raf-1 by LATS1 was found to enable Raf-1 to suppress both MST2 and ERK signaling [XREF_BIBR].",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "12773151847822754",
+  "source_hash": "-2744365759504933562",
+  "claim": "Complex(MET, MET)",
+  "type": "Complex",
+  "agents": [
+   "MET",
+   "MET"
+  ],
+  "pmid": "25797270",
+  "source_api": "sparser",
+  "text": "A1 also form significant hydrophobic interaction with residue ILE-160, MET-146, VAL-27, VAL-96, LEU-93 and LEU-19.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-805362445251740",
+  "source_hash": "-6331947263683058252",
+  "claim": "Complex(E2F1, KLF4)",
+  "type": "Complex",
+  "agents": [
+   "E2F1",
+   "KLF4"
+  ],
+  "pmid": "33726845",
+  "source_api": "reach",
+  "text": "Mechanistic studies revealed that EIF5A2 knockdown reduced the expression of KLF4, which could partially rescue stem like properties abolished by EIF5A2 knockdown or strengthened by EIF5A2 overexpression, through the transcription factor E2F1, which directly bind to KLF4 promoter.",
+  "tags": [
+   "wrong_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-4868504863721750",
+  "source_hash": "4774110353553182275",
+  "claim": "Activation(NFE2L2, retinal) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "NFE2L2",
+   "retinal"
+  ],
+  "pmid": "33516356",
+  "source_api": "sparser",
+  "text": "Both individuals with diabetes and preclinical diabetes models exhibit evidence of a defect in retinal Nrf2 activation.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-15569986985142888",
+  "source_hash": "-2967164316808791966",
+  "claim": "Complex(MYC, PTEN)",
+  "type": "Complex",
+  "agents": [
+   "MYC",
+   "PTEN"
+  ],
+  "pmid": "21926961",
+  "source_api": "sparser",
+  "text": "The fact that Pten  \u2212/\u2212 / Myc  \u2212/\u2212 mice failed to develop leukemia/lymphoma indicated that endogenous N-Myc cannot replace c-Myc activity during leukemia development in Pten  \u2212/\u2212 mice.",
+  "tags": [
+   "no_relation"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "dev"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-26891550562993947",
+  "source_hash": "-6557741805997633631",
+  "claim": "Inhibition(DUSP4, DUSP6) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "DUSP4",
+   "DUSP6"
+  ],
+  "pmid": "35189148",
+  "source_api": "eidos",
+  "text": "Notably , DUSP4 depletion led to an increase in the DUSP6 level , possibly through a post-transcriptional process , and DUSP6 knock-out almost eliminated the DUSP4-depletion effect on cell growth and ERK activity .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-11520280159684879",
+  "source_hash": "-7392214968477066093",
+  "claim": "Complex(FGFR2, PTPN11)",
+  "type": "Complex",
+  "agents": [
+   "FGFR2",
+   "PTPN11"
+  ],
+  "pmid": "23420874",
+  "source_api": "reach",
+  "text": "To measure direct binding of Shp2 to FGFR2 we used fluorescence lifetime imaging microscopy (FLIM) to detect stable complexes through fluorescence resonance energy transfer (FRET) between fluorophore tagged proteins.",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "26142544407086693",
+  "source_hash": "-2316899123084426554",
+  "claim": "Inhibition(MIR200C, MYC) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "MIR200C",
+   "MYC"
+  ],
+  "pmid": "33804458",
+  "source_api": "eidos",
+  "text": "The presence of miR-200c downregulated PD-L1 , c-Myc and beta-catenin under all experimental conditions ( Figure 4 ( A , Bi , Bii , Biii ) ) .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "26142544407086693",
+  "source_hash": "-1855299493059112139",
+  "claim": "Inhibition(MIR200C, MYC) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "MIR200C",
+   "MYC"
+  ],
+  "pmid": "33804458",
+  "source_api": "eidos",
+  "text": "Our results showed that the presence of miR-200c decreased c-Myc either at the transcriptional or protein level , corroborating the in silico analyses .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "-30372950983674971",
+  "source_hash": "-2877591298666013196",
+  "claim": "Activation(glucose, AKT3) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "glucose",
+   "AKT3"
+  ],
+  "pmid": "33951290",
+  "source_api": "eidos",
+  "text": "High glucose promoted expression of AKT3 , a direct target gene of miR-29b , by regulating circHIPK3 that functioned as ceRNA to sponge and down-regulate miR-29b .",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "rasmachine",
+  "stmt_hash": "23373640835764509",
+  "source_hash": "7765769692392244847",
+  "claim": "Phosphorylation(RPS6KB1, MAPT)",
+  "type": "Phosphorylation",
+  "agents": [
+   "RPS6KB1",
+   "MAPT"
+  ],
+  "pmid": "33809910",
+  "source_api": "sparser",
+  "text": "p70S6K, a central regulator of protein biosynthesis, involved in the up-regulation of Tau mRNA translation may also phosphorylate Tau [ xref , xref ].",
+  "tags": [
+   "hypothesis"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "rasmodel",
+  "stmt_hash": "-9595946659161939",
+  "source_hash": "-5676113810875987593",
+  "claim": "Activation(SOS1, KRAS) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "SOS1",
+   "KRAS"
+  ],
+  "pmid": null,
+  "source_api": "trips",
+  "text": "Active SOS1 activates KRAS that is at the membrane.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "skcm",
+  "stmt_hash": "28064979695910123",
+  "source_hash": "9041974818083576543",
+  "claim": "Acetylation(PTEN, TP53)",
+  "type": "Acetylation",
+  "agents": [
+   "PTEN",
+   "TP53"
+  ],
+  "pmid": "24063548",
+  "source_api": "reach",
+  "text": "The reduction of PTEN in the nucleus, in turn, decreased p53 acetylation and transcription, reduced the expression of the p53 target gene glutathione peroxidase-1 (GPX1), resulting in reactive oxygen species (ROS) accumulation and endothelial damage.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "skcm",
+  "stmt_hash": "28064979695910123",
+  "source_hash": "8299291742332801552",
+  "claim": "Acetylation(PTEN, TP53)",
+  "type": "Acetylation",
+  "agents": [
+   "PTEN",
+   "TP53"
+  ],
+  "pmid": "29239139",
+  "source_api": "sparser",
+  "text": "Previous study has indicated that PTEN induced p53 acetylation which regulated p53 protein stability in osteosarcoma U2OS cells xref .",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "skcm",
+  "stmt_hash": "-8850011354677400",
+  "source_hash": "5258581476742600119",
+  "claim": "Dephosphorylation(PTEN, ABI1) residue=Y position=213",
+  "type": "Dephosphorylation",
+  "agents": [
+   "PTEN",
+   "ABI1"
+  ],
+  "pmid": "32673396",
+  "source_api": "sparser",
+  "text": "We demonstrate that PTEN dephosphorylation of Abi1 at Y213 and S216 results in Abi1 degradation through the calpain pathway.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "skcm",
+  "stmt_hash": "1228431257610994",
+  "source_hash": "-4745334840876972466",
+  "claim": "Complex(APCS, NR3C2)",
+  "type": "Complex",
+  "agents": [
+   "APCS",
+   "NR3C2"
+  ],
+  "pmid": "38098397",
+  "source_api": "sparser",
+  "text": "The geo-accumulation index and pollution load index were used to analyze the pollution characteristics of seven heavy metals(Cr, Ni, Cu, Zn, Cd, Pb, and As), and correlation analysis, principal component analysis, and absolute factor score-multiple linear regression(APCS-MLR) were employed to reveal the sources of soil heavy metals from both qualitative and quantitative perspectives.",
+  "tags": [
+   "grounding"
+  ],
+  "label": "incorrect",
+  "statement_label": "incorrect",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "-22633206039430462",
+  "source_hash": "-6499244549837880852",
+  "claim": "Activation(Wnt, cell cycle) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "Wnt",
+   "cell cycle"
+  ],
+  "pmid": "17095283",
+  "source_api": "reach",
+  "text": "It is likely that Wnt signalling also stimulates quiescent melanocyte stem cells to enter the cell cycle to generate a new stem cell as well as a transit amplifying population that will eventually differentiate.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "15881235242301493",
+  "source_hash": "1626623946273518740",
+  "claim": "Activation(IFNG, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNG",
+   "Melanin"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "IFN-gamma regulates the transcription of melanogenesis related genes and increases melanin content in normal human melanocytes.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "15881235242301493",
+  "source_hash": "2050635692506662716",
+  "claim": "Activation(IFNG, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNG",
+   "Melanin"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "1000 U/ml IFN-gamma did n't change the melanin level on day 3 but increased the melanin content on day 7 by 100% (XREF_FIG).",
+  "tags": [
+   "correct",
+   "act_vs_amt"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "15881235242301493",
+  "source_hash": "-3379465869142115779",
+  "claim": "Activation(IFNG, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNG",
+   "Melanin"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "In our study, IFN-gamma promoted the accumulation of melanin in melanocytes, and increased the transcription of some of the melanogenesis related genes.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "15881235242301493",
+  "source_hash": "-5584453742513630543",
+  "claim": "Activation(IFNG, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNG",
+   "Melanin"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "Even though IFN-gamma treatment increases the melanin content in melanocytes, it also causes the morphologic changes of melanocytes including shortened dendrites which might be associated with the change of their melanosome transferring capacity XREF_BIBR.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "11294189804727578",
+  "source_hash": "2251777674672800453",
+  "claim": "Inhibition(NFE2L2, cell death) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "NFE2L2",
+   "cell death"
+  ],
+  "pmid": "21412259",
+  "source_api": "reach",
+  "text": "Knockdown of Nrf2 or zinc protoporphyrin IX (ZnPP) treatment increased cell death caused by H (2) O (2) in melanocytes, but upregulation of Nrf2 or hemin treatment reduced cell death caused by H (2) O (2) in melanocytes.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "8869810517652480",
+  "source_hash": "-6408804159408271770",
+  "claim": "Activation(dopamine, AKT) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "dopamine",
+   "AKT"
+  ],
+  "pmid": "20716947",
+  "source_api": "reach",
+  "text": "As shown in XREF_FIG, NAC clearly inhibited DA induced Akt activation.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "18251993388645274",
+  "source_hash": "-275668964158274413",
+  "claim": "Activation(IFNG, cellular senescence) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNG",
+   "cellular senescence"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "IFN-gamma induction of senescence was attenuated by siRNAs against p21, Janus kinase 2 (JAK2) or signal transducer and activator of transcription 1 (STAT1), but not by JAK1 siRNA nor by p53 inhibitor pifithrin-alpha.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "18251993388645274",
+  "source_hash": "8609048601108846001",
+  "claim": "Activation(IFNG, cellular senescence) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNG",
+   "cellular senescence"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "IFN-gamma can induce senescence in melanocytes and consequently enhance their immuno-competency, leading to a vitiligo-prone milieu.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "18251993388645274",
+  "source_hash": "-7448453592788654010",
+  "claim": "Activation(IFNG, cellular senescence) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IFNG",
+   "cellular senescence"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "Interferon-gamma induces senescence in normal human melanocytes.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "-124049835360055",
+  "source_hash": "-5017380905665117792",
+  "claim": "Activation(IL6, immune response) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "IL6",
+   "immune response"
+  ],
+  "pmid": "24681574",
+  "source_api": "reach",
+  "text": "Our data demonstrated that IFN-gamma blocked cell cycle and induced senescence in melanocytes and consequently increased their immuno-competency by enhancing the expression of immune response accelerators including interleukin 6 (IL-6) and heat shock protein 70 (HSP-70).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "19383030880687226",
+  "source_hash": "2966454053880734504",
+  "claim": "Activation(kaempferide, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "kaempferide",
+   "Melanin"
+  ],
+  "pmid": "29145845",
+  "source_api": "reach",
+  "text": "As Isorhamnetin and Kaempferide increased melanin synthesis, we further explored whether Isorhamnetin and Kaempferide affected tyrosinase activity, the expression of melanin-biosynthetic genes (MC1R, MITF, TYR, TYRP1 and DCT) and the protein level of MITF.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "29170660109585237",
+  "source_hash": "-5843378427389076875",
+  "claim": "IncreaseAmount(JNK, NFE2L2)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "JNK",
+   "NFE2L2"
+  ],
+  "pmid": "32410998",
+  "source_api": "reach",
+  "text": "Inhibition of JNK can markedly impaired the expression of Nrf2 in PIG1, but increased it in PIG3V (XREF_FIG).",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "29170660109585237",
+  "source_hash": "-7764375633357080918",
+  "claim": "IncreaseAmount(JNK, NFE2L2)",
+  "type": "IncreaseAmount",
+  "agents": [
+   "JNK",
+   "NFE2L2"
+  ],
+  "pmid": "32410998",
+  "source_api": "reach",
+  "text": "The Nrf2 expression can be enhanced by JNK in PIG1, in contrast, be reduced by JNK in PIG3V which may cause insufficient activation of Nrf2-ARE pathway to coping with oxidative stress.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "24355131662443456",
+  "source_hash": "-8126338630970183554",
+  "claim": "Activation(isorhamnetin, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "isorhamnetin",
+   "Melanin"
+  ],
+  "pmid": "29145845",
+  "source_api": "reach",
+  "text": "Isorhamnetin significantly increased intracellular and extracellular melanin synthesis in a dose dependent manner.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "17710129205586879",
+  "source_hash": "-3018393096897800940",
+  "claim": "Activation(TNF, cell population proliferation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "cell population proliferation"
+  ],
+  "pmid": "26149498",
+  "source_api": "reach",
+  "text": "For example, TNF-alpha activates and induces proliferation of regulatory T cells (Tregs) in vivo.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "17710129205586879",
+  "source_hash": "3380670240329426256",
+  "claim": "Activation(TNF, cell population proliferation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "cell population proliferation"
+  ],
+  "pmid": "26149498",
+  "source_api": "reach",
+  "text": "14 Instead, through TNFR2 receptors, TNF-alpha can activate and stimulate the proliferation of T cells.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "17710129205586879",
+  "source_hash": "2868297837902940605",
+  "claim": "Activation(TNF, cell population proliferation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "cell population proliferation"
+  ],
+  "pmid": "26149498",
+  "source_api": "sparser",
+  "text": "For example, TNF-\u03b1 activates and induces proliferation of regulatory T cells (Tregs) in vivo . xref - xref Tregs are responsible for immune homeostasis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "17710129205586879",
+  "source_hash": "-1623429168592788170",
+  "claim": "Activation(TNF, cell population proliferation) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "TNF",
+   "cell population proliferation"
+  ],
+  "pmid": "26149498",
+  "source_api": "reach",
+  "text": "For example, TNF-alpha activates and induces proliferation of Tregs invivo.30, 31, 32 Tregs are responsible for immune homeostasis.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "27687775340652872",
+  "source_hash": "-1431430425951352495",
+  "claim": "Phosphorylation(p38, TP53)",
+  "type": "Phosphorylation",
+  "agents": [
+   "p38",
+   "TP53"
+  ],
+  "pmid": "23555779",
+  "source_api": "reach",
+  "text": "Stress induced p38 acts as a protein kinase to phosphorylate p53, leading to cell cycle arrest, apoptosis and cell survival.",
+  "tags": [
+   "correct"
+  ],
+  "label": "correct",
+  "statement_label": "correct",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "27387854621647464",
+  "source_hash": "-6946632035695059124",
+  "claim": "Activation(scopoletin, MITF) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "scopoletin",
+   "MITF"
+  ],
+  "pmid": "25177162",
+  "source_api": "reach",
+  "text": "Western blot analysis suggested that scopoletin increased MITF and tyrosinase protein production in a dose dependent manner (XREF_FIG).",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "27387854621647464",
+  "source_hash": "1460542874465772836",
+  "claim": "Activation(scopoletin, MITF) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "scopoletin",
+   "MITF"
+  ],
+  "pmid": "25177162",
+  "source_api": "reach",
+  "text": "Furthermore, scopoletin was found to increase tyrosinase and MITF through CREB phosphorylation.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "27387854621647464",
+  "source_hash": "1252143520799094197",
+  "claim": "Activation(scopoletin, MITF) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "scopoletin",
+   "MITF"
+  ],
+  "pmid": "25177162",
+  "source_api": "reach",
+  "text": "Furthermore, Western blot analysis showed that scopoletin stimulated the production of microphthalmia associated transcription factor (MITF) and tyrosinase expression via cAMP response element binding protein (CREB) phosphorylation in a dose dependent manner.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "dev"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "-11319518326180426",
+  "source_hash": "-9054434511246946187",
+  "claim": "Activation(scopoletin, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "scopoletin",
+   "Melanin"
+  ],
+  "pmid": "25177162",
+  "source_api": "reach",
+  "text": "Because scopoletin stimulated melanin production via increased expression of MITF and tyrosinase, we investigated the effect of scopoletin on the cAMP pathway.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "-11319518326180426",
+  "source_hash": "-1546111378166170206",
+  "claim": "Activation(scopoletin, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "scopoletin",
+   "Melanin"
+  ],
+  "pmid": "25177162",
+  "source_api": "reach",
+  "text": "The present study determined that scopoletin from C. setidens increases melanin synthesis.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "17865583126825333",
+  "source_hash": "3378977426476035773",
+  "claim": "Inhibition(TGFB1, TYR) obj_activity=activity",
+  "type": "Inhibition",
+  "agents": [
+   "TGFB1",
+   "TYR"
+  ],
+  "pmid": "22975449",
+  "source_api": "reach",
+  "text": "TGF-beta1 decreases melanin synthesis via delayed extracellular signal regulated kinase activation and increases the rate of degradation of tyrosinase and TRP 1 (Kim et al., 2004; Martinez-Esparza et al., 1997).",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "20639713162269792",
+  "source_hash": "1162173050794575335",
+  "claim": "Activation(histamine, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "histamine",
+   "Melanin"
+  ],
+  "pmid": "28419984",
+  "source_api": "reach",
+  "text": "In patients with vitiligo treated with vehicle alone for 5 weeks, the melanin index remained unchanged, while topical histamine treatment increased the melanin index by 38% (p < 0.001 vs. both vehicle and pretreatment), which was paralleled by a> 60% reduction in lesion surface area.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ },
+ {
+  "model": "vitiligo",
+  "stmt_hash": "20639713162269792",
+  "source_hash": "2507867912400285755",
+  "claim": "Activation(histamine, Melanin) obj_activity=activity",
+  "type": "Activation",
+  "agents": [
+   "histamine",
+   "Melanin"
+  ],
+  "pmid": "28419984",
+  "source_api": "reach",
+  "text": "In mice, topical histamine significantly increased the melanin index, while topical co-applications of the H2r antagonist (cimetidine) prevented the expected histamine induced increase in melanin index.",
+  "tags": [
+   "act_vs_amt"
+  ],
+  "label": "partial",
+  "statement_label": "partial",
+  "split": "test"
+ }
+]
