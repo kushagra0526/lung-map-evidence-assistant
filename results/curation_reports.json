@@ -1,0 +1,288 @@
+[
+ {
+  "reaction": "re476",
+  "claim": "PPAR-g activates EGFR",
+  "map_pmids": [
+   "25168821"
+  ],
+  "evidence": [
+   {
+    "emmaa": "Inhibition(EGFR, PPARG)",
+    "belief": 0.86,
+    "pmid": "32265701",
+    "text": "The cellular experiments showed that HD-SB significantly induced cancer cell apoptosis, decreased p-EGFR, HSP90 and bcl-2 expressions, and increased PPARgamma, bax, cleaved caspase 3, cleaved PARP, p-AKT, and p-PI3K expressions compared with HD or SB treatment.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence states that treatment increased PPARgamma while decreasing p-EGFR, which contradicts the claim that PPAR-g activates EGFR.",
+    "in": 252,
+    "out": 49
+   }
+  ],
+  "verdict": "Not supported by retrieved evidence"
+ },
+ {
+  "reaction": "re119",
+  "claim": "EGFR activates Erlotinib",
+  "map_pmids": [
+   "16361555",
+   "18696232",
+   "33777943"
+  ],
+  "evidence": [
+   {
+    "emmaa": "Complex(erlotinib, EGFR)",
+    "belief": 1,
+    "pmid": "27900074",
+    "text": "Erlotinib and gefitinib, 1st generation EGFR-TKIs, reversibly bind to EGFR, preventing its dimerization.",
+    "verdict": "does_not_support",
+    "reason": "The evidence states that Erlotinib binds to EGFR and prevents its dimerization, rather than EGFR activating Erlotinib.",
+    "in": 216,
+    "out": 45
+   },
+   {
+    "emmaa": "Inhibition(erlotinib, EGFR)",
+    "belief": 1,
+    "pmid": "35729652",
+    "text": "With EGFR blocked by Erlotinib, EpiSCs showed reduced phosphorylation of Akt (30.4\u2009\u00b1\u200910.6%, P\u2009<\u20090.01) and mTOR (39.8\u2009\u00b1\u200912.8%, P\u2009<\u20090.01), impaired proliferation and migration after incubated for 24\u00a0h and 36\u00a0h (P\u2009<\u20090.05), and higher levels of apoptosis (11.9\u2009\u00b1\u20091.7%, P\u2009<\u20090.05), and rats showed slower wound healing from d7 to d14 after wounding (P\u2009<\u20090.01).",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence states that Erlotinib blocks EGFR rather than EGFR activating Erlotinib.",
+    "in": 362,
+    "out": 40
+   },
+   {
+    "emmaa": "Activation(EGFR, erlotinib)",
+    "belief": 0.94999822853,
+    "pmid": "23671927",
+    "text": "Three EGFR targeting drugs, Cetuximab, Erlotinib and Tyrphostin AG1478 were used in combination with photodynamic therapy (PDT) in two EGFR positive cell lines, A-431 epidermoid skin carcinoma and WiDr colorectal adenocarcinoma cells.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence only mentions that Erlotinib is an EGFR targeting drug used in combination therapies, but it does not state that EGFR activates Erlotinib.",
+    "in": 245,
+    "out": 53
+   },
+   {
+    "emmaa": "Phosphorylation(erlotinib, EGFR)",
+    "belief": 0.9497812999999999,
+    "pmid": "26515464",
+    "text": "Erlotinib and osimertinib similarly inhibited the phosphorylation of EGFR, AKT, and ERK.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence states that erlotinib inhibits the phosphorylation of EGFR, whereas the claim states that EGFR activates erlotinib.",
+    "in": 208,
+    "out": 48
+   },
+   {
+    "emmaa": "DecreaseAmount(erlotinib, EGFR)",
+    "belief": 0.94757,
+    "pmid": "26325669",
+    "text": "Erlotinib also reduced pEGFR Y845 levels, as previously demonstrated [XREF_BIBR, XREF_BIBR].",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence states that Erlotinib reduces pEGFR levels, which contradicts the claim that EGFR activates Erlotinib.",
+    "in": 219,
+    "out": 48
+   },
+   {
+    "emmaa": "IncreaseAmount(erlotinib, EGFR)",
+    "belief": 0.94757,
+    "pmid": "29568372",
+    "text": "Differences in EGFR expression induced by Cetuximab and Erlotinib were evaluated by flow cytometry and western blotting.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence merely discusses the evaluation of EGFR expression induced by drugs, not EGFR activating Erlotinib.",
+    "in": 209,
+    "out": 43
+   }
+  ],
+  "verdict": "Not supported by retrieved evidence"
+ },
+ {
+  "reaction": "re37",
+  "claim": "MIG-6 inhibits EGFR",
+  "map_pmids": [
+   "24830724"
+  ],
+  "evidence": [
+   {
+    "emmaa": "Phosphorylation(EGFR, ERRFI1)",
+    "belief": 0.951,
+    "pmid": "32552717",
+    "text": "More recent work showed that unlike wild type (WT) EGFR, mutant EGFR phosphorylates Mig-6 and phosphorylated Mig-6 negatively regulates the degradation of EGFR mutants in lung adenocarcinoma.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence states that mutant EGFR phosphorylates Mig-6 which negatively regulates the degradation of EGFR mutants, rather than Mig-6 inhibiting EGFR as claimed.",
+    "in": 224,
+    "out": 53
+   },
+   {
+    "emmaa": "Inhibition(ERRFI1, EGFR)",
+    "belief": 0.9497812999999999,
+    "pmid": "35223886",
+    "text": "Furthermore, we found that glucocorticoids can downregulate the expression of EGFR ligands, EGF and HB-EGF, while upregulate the expression of EGFR inhibitor, Gene 33, explaining how glucocorticoids suppress EGFR signaling.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence discusses Gene 33 as an EGFR inhibitor, but does not mention MIG-6 inhibiting EGFR.",
+    "in": 233,
+    "out": 39
+   },
+   {
+    "emmaa": "Activation(ERRFI1, EGFR)",
+    "belief": 0.9419,
+    "pmid": "33853673",
+    "text": "ERRFI1 expression was specifically and strongly (16-fold) upregulated in the LM S4 / F2T2 ^ tumor, explaining the downregulation of EGFR in this tumor in the absence of significantmRNA expression change.",
+    "verdict": "partial",
+    "reason": "The sentence links ERRFI1 (which encodes MIG-6) upregulation to EGFR downregulation, but does not explicitly state a direct biochemical inhibition mechanism.",
+    "in": 233,
+    "out": 48
+   },
+   {
+    "emmaa": "Complex(ERRFI1, EGFR)",
+    "belief": 0.8775000000000001,
+    "pmid": "33869036",
+    "text": "ERRFI1 binds to EGFR family member proteins via its ErbB2-binding domain and inhibits the tyrosine kinase activity.",
+    "verdict": "supports",
+    "reason": "The evidence sentence states that ERRFI1 binds to EGFR family members and inhibits their tyrosine kinase activity, and MIG-6 is a well-known alias for ERRFI1.",
+    "in": 212,
+    "out": 53
+   }
+  ],
+  "verdict": "Mixed: supporting and contradicting evidence"
+ },
+ {
+  "reaction": "re52",
+  "claim": "MDM2 inhibits p53",
+  "map_pmids": [
+   "19955655",
+   "22024162",
+   "22859294",
+   "30988629"
+  ],
+  "evidence": [
+   {
+    "emmaa": "Complex(TP53, MDM2)",
+    "belief": 1,
+    "pmid": "33144325",
+    "text": "We optimized DoMY-Seq by taking advantage of the well-described and high-affinity interaction between KRAS and CRAF, and we provide high resolution domain mapping on this and other protein interacting pairs, including CRAF-MEK1, RIT1-RGL3, and p53-MDM2.",
+    "verdict": "partial",
+    "reason": "The evidence sentence mentions the p53-MDM2 interacting pair and their high-affinity interaction, but it does not explicitly state the regulatory direction that MDM2 inhibits p53.",
+    "in": 256,
+    "out": 51
+   },
+   {
+    "emmaa": "DecreaseAmount(MDM2, TP53)",
+    "belief": 1,
+    "pmid": "33536467",
+    "text": "All three inhibitors have been well characterized to upregulate transcription of p53 targets including Bax, Puma, CDKN1A, and MDM2 in TP53 wild-type cells XREF_BIBR, XREF_BIBR, XREF_BIBR, XREF_BIBR, XREF_BIBR.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence discusses inhibitors upregulating transcription of p53 targets including MDM2, but does not state that MDM2 inhibits p53.",
+    "in": 257,
+    "out": 48
+   },
+   {
+    "emmaa": "Ubiquitination(MDM2, TP53)",
+    "belief": 1,
+    "pmid": "33648535",
+    "text": "MDM2 ubiquitination of p53 facilitates its XPO1 mediated nuclear export, thus limiting p53 tumor suppressor functions.",
+    "verdict": "supports",
+    "reason": "The evidence sentence states that MDM2 ubiquitinates p53 to facilitate its export and limit its functions, which supports the claim that MDM2 inhibits p53.",
+    "in": 218,
+    "out": 53
+   },
+   {
+    "emmaa": "IncreaseAmount(TP53, MDM2)",
+    "belief": 0.923,
+    "pmid": "33150270",
+    "text": "P53, in its turn, upregulated the expression of MDM2 via auto-regulatory loop.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence states that p53 upregulates MDM2, which is the reverse direction of the claimed MDM2 inhibits p53 relationship.",
+    "in": 211,
+    "out": 48
+   },
+   {
+    "emmaa": "IncreaseAmount(MDM2, TP53)",
+    "belief": 0.8775000000000001,
+    "pmid": "39164253",
+    "text": "Here we show in cells lacking p53 expression that knockdown of Mdm2 or MdmX, as well as pharmacological inhibition of the Mdm2/MdmX complex, not only reduces cell migration and invasion, but also impairs cell spreading and focal adhesion formation.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence discusses the effects of knocking down Mdm2 or MdmX in p53-null cells on cell migration, invasion, spreading, and focal adhesion, but it does not state that MDM2 inhibits p53.",
+    "in": 245,
+    "out": 71
+   },
+   {
+    "emmaa": "Activation(TP53, MDM2)",
+    "belief": 0.86,
+    "pmid": "32020437",
+    "text": "In acute myeloid leukemia (AML), TP53 mutations and dysregulation of wild-type p53 is common and supports an MDM2 antagonist as a therapy.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence mentions that p53 dysregulation supports an MDM2 antagonist therapy, but it does not state that MDM2 inhibits p53.",
+    "in": 224,
+    "out": 54
+   }
+  ],
+  "verdict": "Mixed: supporting and contradicting evidence"
+ },
+ {
+  "reaction": "re51",
+  "claim": "p53 activates MDM2",
+  "map_pmids": [
+   "22024162",
+   "22859294"
+  ],
+  "evidence": [
+   {
+    "emmaa": "Complex(TP53, MDM2)",
+    "belief": 1,
+    "pmid": "33144325",
+    "text": "We optimized DoMY-Seq by taking advantage of the well-described and high-affinity interaction between KRAS and CRAF, and we provide high resolution domain mapping on this and other protein interacting pairs, including CRAF-MEK1, RIT1-RGL3, and p53-MDM2.",
+    "verdict": "partial",
+    "reason": "The sentence mentions the interaction between p53 and MDM2, but it describes a physical protein-protein interaction rather than the activation of MDM2 by p53.",
+    "in": 256,
+    "out": 54
+   },
+   {
+    "emmaa": "DecreaseAmount(MDM2, TP53)",
+    "belief": 1,
+    "pmid": "33536467",
+    "text": "All three inhibitors have been well characterized to upregulate transcription of p53 targets including Bax, Puma, CDKN1A, and MDM2 in TP53 wild-type cells XREF_BIBR, XREF_BIBR, XREF_BIBR, XREF_BIBR, XREF_BIBR.",
+    "verdict": "supports",
+    "reason": "The evidence sentence states that inhibitors upregulate transcription of p53 targets including MDM2, confirming the activation relationship between p53 and MDM2.",
+    "in": 257,
+    "out": 50
+   },
+   {
+    "emmaa": "Ubiquitination(MDM2, TP53)",
+    "belief": 1,
+    "pmid": "33648535",
+    "text": "MDM2 ubiquitination of p53 facilitates its XPO1 mediated nuclear export, thus limiting p53 tumor suppressor functions.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence discusses MDM2 ubiquitination of p53, which is the reverse of the claimed p53 activates MDM2 interaction.",
+    "in": 218,
+    "out": 53
+   },
+   {
+    "emmaa": "IncreaseAmount(TP53, MDM2)",
+    "belief": 0.923,
+    "pmid": "33150270",
+    "text": "P53, in its turn, upregulated the expression of MDM2 via auto-regulatory loop.",
+    "verdict": "supports",
+    "reason": "The evidence sentence explicitly states that P53 upregulated the expression of MDM2, which directly corresponds to the claim that p53 activates MDM2.",
+    "in": 211,
+    "out": 50
+   },
+   {
+    "emmaa": "IncreaseAmount(MDM2, TP53)",
+    "belief": 0.8775000000000001,
+    "pmid": "39164253",
+    "text": "Here we show in cells lacking p53 expression that knockdown of Mdm2 or MdmX, as well as pharmacological inhibition of the Mdm2/MdmX complex, not only reduces cell migration and invasion, but also impairs cell spreading and focal adhesion formation.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence investigates the effects of Mdm2 knockdown in cells lacking p53, rather than stating that p53 activates MDM2.",
+    "in": 245,
+    "out": 52
+   },
+   {
+    "emmaa": "Activation(TP53, MDM2)",
+    "belief": 0.86,
+    "pmid": "32020437",
+    "text": "In acute myeloid leukemia (AML), TP53 mutations and dysregulation of wild-type p53 is common and supports an MDM2 antagonist as a therapy.",
+    "verdict": "does_not_support",
+    "reason": "The evidence sentence mentions TP53 mutations and an MDM2 antagonist as therapy in AML, but does not state that p53 activates MDM2.",
+    "in": 224,
+    "out": 54
+   }
+  ],
+  "verdict": "Mixed: supporting and contradicting evidence"
+ }
+]

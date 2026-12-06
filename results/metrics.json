@@ -1,0 +1,51 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "n": 96,
+ "errors": 0,
+ "accuracy": 0.875,
+ "incorrect_class": {
+  "precision": 0.5,
+  "recall": 0.14285714285714285,
+  "f1": 0.22222222222222224,
+  "tp": 1,
+  "predicted": 2,
+  "gold": 7
+ },
+ "confusion": {
+  "supports|supports": 82,
+  "supports|does_not_support": 1,
+  "partial|partial": 1,
+  "supports|partial": 2,
+  "does_not_support|supports": 3,
+  "does_not_support|partial": 3,
+  "does_not_support|does_not_support": 1,
+  "partial|supports": 3
+ },
+ "gold_counts": {
+  "correct": 85,
+  "partial": 4,
+  "incorrect": 7
+ },
+ "recall_by_error_tag": {
+  "wrong_relation": {
+   "caught": 0,
+   "n": 2
+  },
+  "no_relation": {
+   "caught": 0,
+   "n": 3
+  },
+  "entity_boundaries": {
+   "caught": 1,
+   "n": 1
+  },
+  "grounding": {
+   "caught": 0,
+   "n": 1
+  }
+ },
+ "tokens_per_item": {
+  "in": 218.3125,
+  "out": 37.677083333333336
+ }
+}

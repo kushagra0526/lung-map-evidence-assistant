@@ -1,0 +1,5 @@
+cache/
+scratch/
+data/NSCLC.xml
+__pycache__/
+.pytest_cache/
