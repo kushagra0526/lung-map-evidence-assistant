@@ -102,3 +102,17 @@ def test_direction_check():
     assert "reversed" in report.direction_check(r, st("DecreaseAmount", "MDM2", "TP53"))
     assert "opposite sign" in report.direction_check(r, st("Inhibition", "TP53", "MDM2"))
     assert report.direction_check(r, {"type": "Complex", "members": [{"name": "MDM2"}, {"name": "TP53"}]}) is None
+
+
+def test_majority_vote():
+    v = lambda *x: [{"verdict": a} for a in x]
+    assert verifier.majority(v("supports", "supports", "partial")) == "supports"
+    assert verifier.majority(v("supports", "partial", "does_not_support")) == "partial"
+    assert verifier.majority(v("partial")) == "partial"
+
+
+def test_cues_fire():
+    it = {"agents": ["EGFR", "RAD51"], "text": "EGFR-RAD51 fusions may not be targetable."}
+    c = verifier.cues(it)
+    assert "hedging" in c and "negation" in c and "fusion" in c
+    assert verifier.cues({"agents": ["A"], "text": "A binds B."}) == ""

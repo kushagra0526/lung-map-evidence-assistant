@@ -121,6 +121,8 @@ def call_gemini(prompt, model=MODEL, retries=4, temperature=0, vote=0):
             return res
         except (ValueError, KeyError, IndexError, requests.RequestException) as e:
             err = type(e).__name__ + (f": {e}" if isinstance(e, ValueError) else "")
+    if err == "HTTP 429":  # daily free-tier quota: stop instead of recording errors; a rerun resumes from the cache
+        raise SystemExit("Gemini free-tier quota exhausted; rerun later, finished items are cached")
     raise RuntimeError(f"Gemini call failed after {retries} tries: {err}")
 
 
@@ -134,8 +136,8 @@ def verify(item, version="v1", votes=1):
         else:
             prompt = PROMPT_V2.format(claim=item["claim"], pmid=item.get("pmid") or "n/a", text=text, cues=cues(item))
         runs = [call_gemini(prompt, temperature=0 if votes == 1 else 0.7, vote=i) for i in range(votes)]
-        out = runs[0][0] if votes == 1 else {"verdict": majority([r[0] for r in runs]),
-                                             "reason": next(r[0]["reason"] for r in runs if r[0]["verdict"] == majority([x[0] for x in runs])) if any(r[0]["verdict"] == majority([x[0] for x in runs]) for r in runs) else runs[0][0]["reason"]}
+        winner = majority([r[0] for r in runs])
+        out = next((r[0] for r in runs if r[0]["verdict"] == winner), {"verdict": winner, "reason": "three-way split"})
         return {**out, "in": sum(r[1]["in"] for r in runs), "out": sum(r[1]["out"] for r in runs)}
     except RuntimeError as e:
         return {"verdict": "error", "reason": str(e), "in": 0, "out": 0}
