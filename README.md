@@ -116,6 +116,10 @@ gpt-researcher plans sub-queries, retrieves sources and writes a cited report. T
 
   With incorrect-class recall around 0.5, the verifier is a ranking aid for the curator, not a filter to trust on its own.
 
+## SIRT1/PARP1 comparison and GSoC plan (nrnb/GoogleSummerOfCode#262)
+
+[comparison.md](comparison.md) compares the Deep Research report linked in the issue with the human SIRT1/PARP1 review (Luna, Aladjem, Kohn 2013): sources, quotes with pages, counts and what the checker above would address. [proposal-draft.md](proposal-draft.md) is the draft plan; [job2-changes.md](job2-changes.md) lists the corrections made to the first version. Only this one topic had both reports linked in the issue.
+
 ## AI-use disclosure
 
 This repository was built with Claude Code (Anthropic); the verifier calls Gemini. Code, results and text were produced with AI assistance and reviewed by the repository owner.
